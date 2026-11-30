@@ -30,13 +30,19 @@ Openbare, feitelijke gegevens en de kennisbank van **Brandpreventie Techniek B.V
 | Bestand | Inhoud |
 |---|---|
 | [`kennisbank-nl.md`](kennisbank-nl.md) · [`kennisbank-be.md`](kennisbank-be.md) | Alle kennisbankartikelen (NL en BE): kern, onderwerpen en veelgestelde vragen, met link naar het volledige artikel |
+| [`checklist-keuringen-nl.md`](checklist-keuringen-nl.md) · [`checklist-keuringen-be.md`](checklist-keuringen-be.md) | Welke keuringen en controles een bedrijf nodig heeft, hoe vaak en volgens welke norm |
+| [`normen-nl.md`](normen-nl.md) · [`normen-be.md`](normen-be.md) | Normen en regelgeving die wij toepassen, met toelichting en waar u er meer over leest |
+| [`werkgebied-nl.md`](werkgebied-nl.md) · [`werkgebied-be.md`](werkgebied-be.md) | Plaatsen en provincies met een eigen pagina per dienst |
 | [`data/bedrijf.json`](data/bedrijf.json) | Bedrijfsgegevens NL en BE |
 | `data/paginas-nl.json` · `data/paginas-be.json` | Diensten- en informatiepagina's met URL en samenvatting |
 | `data/prijzen-nl.json` · `data/prijzen-be.json` | Tarieven uit de prijzenlijst (indicatief, excl. btw; de offerte is leidend) |
 | `data/veelgestelde-vragen-nl.json` · `data/veelgestelde-vragen-be.json` | Veelgestelde vragen met antwoord en bron |
 | `data/kennisbank-nl.json` · `data/kennisbank-be.json` | Kennisbank als gestructureerde gegevens |
+| `data/diensten-nl.jsonld` · `data/diensten-be.jsonld` | Diensten als schema.org-gegevens (Service), zoals ze op de dienstpagina's staan |
+| `data/normen-nl.json` · `data/normen-be.json` | Normen met de pagina's waar ze genoemd worden |
+| `data/werkgebied-nl.json` · `data/werkgebied-be.json` | Werkgebied: plaatsen met de diensten en pagina-links |
 
-De gegevens worden elke maand automatisch bijgewerkt vanaf de websites.
+De gegevens worden elke maand automatisch bijgewerkt vanaf de websites (de checklists worden handmatig bijgehouden).
 
 ## Volledige tekst voor AI-zoekmachines
 
