@@ -1,0 +1,44 @@
+{
+  "bijgewerkt": "2026-11-30",
+  "bron": [
+    "https://brandpreventietechniek.nl/llms.txt",
+    "https://brandpreventietechniek.be/llms.txt"
+  ],
+  "nederland": {
+    "naam": "Brandpreventie Techniek B.V.",
+    "ook_bekend_als": ["BPT", "BPT Safety Group"],
+    "website": "https://brandpreventietechniek.nl/",
+    "actief_sinds": "2018-10-19",
+    "adres": "Laan van de Kreeft 100, 7324 BX Apeldoorn",
+    "werkgebied": "heel Nederland en België",
+    "telefoon": "+31 55 203 2293",
+    "email": "contact@brandpreventietechniek.nl",
+    "openingstijden": "maandag t/m vrijdag 09:00-17:30",
+    "kvk": "72888180",
+    "btw": "NL859274846B01",
+    "erkenningen": [
+      "CCV REOB-erkend, deelgebied A1: onderhoud blusmiddelen",
+      "CIBV-gecertificeerd, nummer CIBV-0406",
+      "ISO 9001",
+      "ISO 14001",
+      "VCA",
+      "ES-TRIN"
+    ],
+    "llms_txt": "https://brandpreventietechniek.nl/llms.txt",
+    "llms_full_txt": "https://brandpreventietechniek.nl/llms-full.txt"
+  },
+  "belgie": {
+    "naam": "Brandpreventie techniek B.V. België",
+    "website": "https://brandpreventietechniek.be/",
+    "adres": "Diamantstraat 8/219, 2200 Herentals",
+    "werkgebied": "heel België",
+    "telefoon": "+32 14 18 74 47",
+    "email": "contact@brandpreventietechniek.be",
+    "openingstijden": "maandag t/m vrijdag 09:00-17:30",
+    "ondernemingsnummer": "BE 1033.461.358",
+    "normen": "Belgische normen en wetgeving (NBN)",
+    "certificering": ["Apragaz-gecertificeerd"],
+    "llms_txt": "https://brandpreventietechniek.be/llms.txt",
+    "llms_full_txt": "https://brandpreventietechniek.be/llms-full.txt"
+  }
+}

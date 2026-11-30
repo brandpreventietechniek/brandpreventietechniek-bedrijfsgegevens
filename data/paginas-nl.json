@@ -1,0 +1,270 @@
+{
+  "bron": "https://brandpreventietechniek.nl",
+  "paginas": [
+    {
+      "pagina": "Uw totaalpartner in brandbeveiliging",
+      "url": "https://brandpreventietechniek.nl/",
+      "samenvatting": "Uw totaalpartner in brandbeveiliging: keuring en onderhoud van blusmiddelen, brandmeldinstallaties, noodverlichting en brandwering. Eén aanspreekpunt."
+    },
+    {
+      "pagina": "Brandveiligheidsadvies & begeleiding — veilige, conforme en toekomstbestendige gebouwen",
+      "url": "https://brandpreventietechniek.nl/advies-begeleiding/",
+      "samenvatting": "Brandpreventie Techniek ondersteunt verhuurders, bedrijven en instellingen bij het realiseren van veilige, conforme en toekomstbestendige gebouwen."
+    },
+    {
+      "pagina": "AED onderhoud, controle en keuring",
+      "url": "https://brandpreventietechniek.nl/aed-controle-keuring-onderhoud/",
+      "samenvatting": "Jaarlijks AED-onderhoud op locatie: test van energieafgifte met extern meetapparaat, controle van batterij en elektroden, inclusief sticker en rapportage."
+    },
+    {
+      "pagina": "Arbeidsmiddelen laten keuren, Arbo-conform",
+      "url": "https://brandpreventietechniek.nl/arbeidsmiddelen-keuren/",
+      "samenvatting": "Arbeidsmiddelen keuren is verplicht (Arbobesluit art. 7.4a): elektrisch gereedschap volgens NEN 3140, ladders en trappen volgens NEN 2484. Op locatie."
+    },
+    {
+      "pagina": "Automatische blussystemen",
+      "url": "https://brandpreventietechniek.nl/automatische-blussystemen/",
+      "samenvatting": "Automatische blussystemen voor keuken, schakelkast, serverruimte, machines en voertuigen. Plaatsing en jaarlijks onderhoud in heel Nederland. Prijs op offerte."
+    },
+    {
+      "pagina": "Beheerderstaken BMI uitbesteden aan een specialist",
+      "url": "https://brandpreventietechniek.nl/beheerderstaken-brandmeldinstallatie/",
+      "samenvatting": "Brandpreventie Techniek neemt de wettelijk verplichte beheerderstaken van uw brandmeldinstallatie (BMI) over, conform NEN 2654-1."
+    },
+    {
+      "pagina": "BHV basiscursus",
+      "url": "https://brandpreventietechniek.nl/bhv-basiscursus/",
+      "samenvatting": "BHV basiscursus bij Brandpreventie Techniek. Bekijk wat de cursus inhoudt en vraag vrijblijvend een offerte aan voor uw organisatie. Landelijk in NL en BE."
+    },
+    {
+      "pagina": "Brandveiligheid per branche",
+      "url": "https://brandpreventietechniek.nl/branches/",
+      "samenvatting": "Brandveiligheid per branche: van VvE en zorg tot horeca, retail en industrie. All-in geregeld, landelijk en met één vast aanspreekpunt."
+    },
+    {
+      "pagina": "Brandblusser laten keuren en onderhouden",
+      "url": "https://brandpreventietechniek.nl/brandblusser-onderhoud-keuring/",
+      "samenvatting": "Onderhoud en keuring van brandblussers volgens NEN 2559 door REOB-erkende monteurs. Vanaf € 16,25 per toestel excl. btw, landelijk in NL en BE."
+    },
+    {
+      "pagina": "Branddeuren laten inspecteren, onderhouden en repareren",
+      "url": "https://brandpreventietechniek.nl/branddeuren/",
+      "samenvatting": "Brandpreventie Techniek inspecteert en onderhoudt branddeuren, inclusief het zelfsluitende mechanisme, conform de eisen uit het Besluit bouwwerken."
+    },
+    {
+      "pagina": "Brandkleppen laten keuren, testen en onderhouden",
+      "url": "https://brandpreventietechniek.nl/brandkleppen/",
+      "samenvatting": "Brandpreventie Techniek inspecteert, test en onderhoudt brandkleppen in ventilatiesystemen, conform NEN-EN 15650 en NEN 6053."
+    },
+    {
+      "pagina": "Brandmeldinstallatie basis",
+      "url": "https://brandpreventietechniek.nl/brandmelder-installatie-en-service/",
+      "samenvatting": "Brandpreventie Techniek levert FireAngel rookmelders en verzorgt de professionele installatie en het onderhoud van brandmeldinstallaties."
+    },
+    {
+      "pagina": "Brandmeldinstallatie laten certificeren",
+      "url": "https://brandpreventietechniek.nl/brandmeldinstallatie-certificering/",
+      "samenvatting": "Inspectie en certificering van uw brandmeldinstallatie volgens het CCV-inspectieschema, met inspectierapport en certificaat dat 1 tot 3 jaar geldig is."
+    },
+    {
+      "pagina": "Brandslanghaspel laten keuren en onderhouden",
+      "url": "https://brandpreventietechniek.nl/brandslanghaspel-onderhoud-keuring/",
+      "samenvatting": "Brandslanghaspels jaarlijks laten keuren conform NEN-EN 671-3 door REOB-erkende monteurs, inclusief de vijfjaarlijkse waterdruktest en rapportage per haspel."
+    },
+    {
+      "pagina": "Brandwacht huren — rijksgediplomeerde brandwachten in heel Nederland",
+      "url": "https://brandpreventietechniek.nl/brandwacht-huren/",
+      "samenvatting": "Brandwacht inhuren bij uitval van de brandmeldinstallatie, heetwerk, bouw of evenementen? Rijksgediplomeerde brandwachten in heel Nederland."
+    },
+    {
+      "pagina": "Brandwerende doorvoeren laten aanleggen en onderhouden",
+      "url": "https://brandpreventietechniek.nl/brandwerende-doorvoeren/",
+      "samenvatting": "Brandwerende doorvoeringen laten aanbrengen en controleren, afgestemd op de WBDBO (NEN 6068) en NEN 6075. Landelijk, reactie binnen 24 uur."
+    },
+    {
+      "pagina": "Ontruimingsalarminstallatie laten certificeren",
+      "url": "https://brandpreventietechniek.nl/certificering-ontruimingsinstallatie/",
+      "samenvatting": "Brandpreventie Techniek certificeert uw ontruimingsalarminstallatie (OAI) conform het CCV-inspectieschema. Landelijk inzetbaar in Nederland en België."
+    },
+    {
+      "pagina": "Zorg dat uw brandveiligheid op orde is – plan een gratis inventarisatie",
+      "url": "https://brandpreventietechniek.nl/contact-2/",
+      "samenvatting": "Meld u aan voor onderhoud en keuring van uw brandbeveiliging bij Brandpreventie Techniek. Vul het formulier in, dan nemen wij contact met u op."
+    },
+    {
+      "pagina": "Zorg dat uw brandveiligheid op orde is – plan een gratis inventarisatie",
+      "url": "https://brandpreventietechniek.nl/contact/",
+      "samenvatting": "Neem contact op met Brandpreventie Techniek voor brandbeveiliging, keuringen en advies. Bel 055 20 32 293 of stuur ons een bericht."
+    },
+    {
+      "pagina": "Noodverlichting laten controleren en onderhouden",
+      "url": "https://brandpreventietechniek.nl/controle-en-keuring-noodverlichting/",
+      "samenvatting": "Noodverlichting maandelijks testen en jaarlijks laten keuren volgens NEN-EN 50172 en NEN-EN 1838: duurtest, lichtbronnen en rapport per armatuur."
+    },
+    {
+      "pagina": "EHBO- en BHV-koffer laten controleren en bijvullen",
+      "url": "https://brandpreventietechniek.nl/controleenkeuringehbokoffer/",
+      "samenvatting": "EHBO- en BHV-koffer laten controleren? Wij toetsen de inhoud aan de Oranje Kruis-richtlijn, vullen direct aan en leveren een rapportage."
+    },
+    {
+      "pagina": "Direct hulp bij brandveiligheid",
+      "url": "https://brandpreventietechniek.nl/direct-hulp/",
+      "samenvatting": "Brief van de gemeente, storing of keuring verlopen? Direct hulp bij brandveiligheid: reactie binnen 24 uur bij een complete aanvraag."
+    },
+    {
+      "pagina": "Droge blusleiding aanleggen bij nieuwbouw en renovatie",
+      "url": "https://brandpreventietechniek.nl/droge-blusleiding-aanleggen/",
+      "samenvatting": "Brandpreventie Techniek ontwerpt en installeert droge blusleidingen voor hoogbouw, kantoren, parkeergarages en andere gebouwen."
+    },
+    {
+      "pagina": "Droge blusleiding afpersen volgens NEN 1594",
+      "url": "https://brandpreventietechniek.nl/droge-blusleiding-afpersen/",
+      "samenvatting": "Droge blusleiding afpersen volgens NEN 1594: eens per 5 jaar, op 16 of 24 bar, met persrapport en certificaat. Onderhoud vanaf € 12,50 per aansluitpunt excl."
+    },
+    {
+      "pagina": "Periodiek onderhoud van uw droge blusleiding",
+      "url": "https://brandpreventietechniek.nl/droge-blusleiding-onderhoud/",
+      "samenvatting": "Brandpreventie Techniek voert het periodieke onderhoud van droge blusleidingen uit conform NEN 1594, zodat de installatie inzetbaar blijft."
+    },
+    {
+      "pagina": "Droge blusleiding laten onderhouden, afpersen, repareren of aanleggen",
+      "url": "https://brandpreventietechniek.nl/droge-blusleiding/",
+      "samenvatting": "Droge blusleiding laten onderhouden, afpersen, repareren of aanleggen. Voor gebouweigenaren, beheerders, VvE's en aannemers, landelijk in Nederland."
+    },
+    {
+      "pagina": "Zo gaan wij om met het milieu",
+      "url": "https://brandpreventietechniek.nl/duurzaam-ondernemen/",
+      "samenvatting": "Brandveiligheid en verantwoord ondernemen gaan bij Brandpreventie Techniek hand in hand. Landelijk inzetbaar in Nederland en België."
+    },
+    {
+      "pagina": "Evacuatieplan laten opstellen — een veilige, effectieve ontruiming conform NEN 8112",
+      "url": "https://brandpreventietechniek.nl/evacuatieplan/",
+      "samenvatting": "Bij Brandpreventie Techniek zorgen wij voor professionele evacuatieplannen die voldoen aan alle wet- en regelgeving én aan de relevante NEN-normen."
+    },
+    {
+      "pagina": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+      "url": "https://brandpreventietechniek.nl/faq/",
+      "samenvatting": "Antwoorden over onderhoud, keuring, branddetectie, rookmelders, ventilatie, certificaten en praktische situaties. Staat uw vraag er niet bij?"
+    },
+    {
+      "pagina": "Gebruiksmelding brandveilig gebruik — snel, deskundig en conform het Bbl",
+      "url": "https://brandpreventietechniek.nl/gebruiksmelding-brandveilig-gebruik/",
+      "samenvatting": "In veel situaties is een gebruiksmelding brandveilig gebruik wettelijk verplicht. Brandpreventie Techniek is landelijk inzetbaar in Nederland en België."
+    },
+    {
+      "pagina": "Hoge druk droge blusleidingen (HDDBL)",
+      "url": "https://brandpreventietechniek.nl/hoge-druk-droge-blusleiding-hddbl/",
+      "samenvatting": "Naast standaard droge blusleidingen levert Brandpreventie Techniek ook hogedruksystemen (HDDBL): dunnere leidingen die onder hogere druk werken."
+    },
+    {
+      "pagina": "Kennisbank brandpreventie",
+      "url": "https://brandpreventietechniek.nl/kennisbank/",
+      "samenvatting": "Alles wat u moet weten over brandveiligheid in Nederland: brandklassen, blusmiddelen, normen en wetgeving, helder uitgelegd door Brandpreventie Techniek."
+    },
+    {
+      "pagina": "NEN 1010 keuring voor nieuwe elektrische installaties",
+      "url": "https://brandpreventietechniek.nl/nen-1010-keuring/",
+      "samenvatting": "NEN 1010 keuring van nieuwe of aangepaste elektrische installaties. Richtprijs € 295 – € 950 excl. btw. Landelijk inzetbaar in Nederland en België."
+    },
+    {
+      "pagina": "NEN 3140 keuring van bestaande elektrische installaties",
+      "url": "https://brandpreventietechniek.nl/nen-3140-keuring/",
+      "samenvatting": "NEN 3140-keuring (Scope 8) en Scope 10 door SCIOS-gecertificeerde inspecteurs. Verplicht vanuit de Arbowet, landelijk inzetbaar, reactie binnen 24 uur."
+    },
+    {
+      "pagina": "Noodplan laten opstellen — alle noodprocedures helder en praktijkgericht",
+      "url": "https://brandpreventietechniek.nl/noodplan/",
+      "samenvatting": "Brandpreventie Techniek stelt heldere en praktijkgerichte noodplannen op, zodat uw organisatie in elke noodsituatie adequaat kan handelen."
+    },
+    {
+      "pagina": "Direct hulp nodig bij brandveiligheid?",
+      "url": "https://brandpreventietechniek.nl/offerte-aanvragen-spoed/",
+      "samenvatting": "Spoedopdracht voor uw brandveiligheid? Vraag direct een spoedofferte aan bij Brandpreventie Techniek, actief in heel Nederland en België."
+    },
+    {
+      "pagina": "Offerte aanvragen brandpreventie",
+      "url": "https://brandpreventietechniek.nl/offerte-aanvragen/",
+      "samenvatting": "Offerte aanvragen"
+    },
+    {
+      "pagina": "Brandmeldinstallatie laten onderhouden",
+      "url": "https://brandpreventietechniek.nl/onderhoud-brandmeldinstallatie/",
+      "samenvatting": "Brandpreventie Techniek onderhoudt uw brandmeldinstallatie (BMI) jaarlijks conform NEN 2654-1. Landelijk inzetbaar in Nederland en België."
+    },
+    {
+      "pagina": "Onderhoud mechanische ventilatie & kanaalreiniging in heel Nederland",
+      "url": "https://brandpreventietechniek.nl/onderhoud-mechanische-ventilatie/",
+      "samenvatting": "Onderhoud mechanische ventilatie: ventilatiebox elke 2 jaar, kanalen elke 5 jaar reinigen. Compleet met inregelen en meetrapport, € 149,00 per woning excl. btw."
+    },
+    {
+      "pagina": "Ontruimingsplattegronden laten maken — duidelijk, professioneel en NEN-conform",
+      "url": "https://brandpreventietechniek.nl/ontruimingsplattegronden/",
+      "samenvatting": "Ontruimingsplattegronden laten maken is essentieel voor veiligheid en in veel situaties verplicht. Landelijk inzetbaar in Nederland en België."
+    },
+    {
+      "pagina": "Over Brandpreventie Techniek",
+      "url": "https://brandpreventietechniek.nl/over-ons/",
+      "samenvatting": "Van de kleine kapperszaak tot de grote industrie — sinds 2018 de complete partner voor brandveiligheid, vertrouwd door meer dan 20.000 opdrachtgevers."
+    },
+    {
+      "pagina": "Passieve brandveiligheid: bouwkundige bescherming tegen brand en rook",
+      "url": "https://brandpreventietechniek.nl/passieve-brandveiligheid/",
+      "samenvatting": "Passieve brandveiligheid houdt brand en rook binnen een brandcompartiment, zonder dat er iets hoeft te schakelen of te activeren."
+    },
+    {
+      "pagina": "Prijslijst Brandveiligheid & Onderhoud",
+      "url": "https://brandpreventietechniek.nl/prijzenlijst/",
+      "samenvatting": "Bekijk de prijslijst van Brandpreventie Techniek voor keuring en onderhoud van brandblussers, haspels en andere brandbeveiliging."
+    },
+    {
+      "pagina": "RI&E laten opstellen door Brandpreventie Techniek",
+      "url": "https://brandpreventietechniek.nl/rie-laten-opstellen-door-brandpreventie-techniek/",
+      "samenvatting": "Laat uw Risico-Inventarisatie en -Evaluatie (RI&E) zorgvuldig opstellen door Brandpreventie Techniek en krijg helder overzicht van de risico's."
+    },
+    {
+      "pagina": "Scope 10 keuring: brandveiligheid elektrisch materieel",
+      "url": "https://brandpreventietechniek.nl/scope-10-keuring/",
+      "samenvatting": "Brandpreventie Techniek voert SCIOS Scope 10 keuringen uit conform NTA 8220, gericht op het brandrisico van elektrische installaties en apparatuur."
+    },
+    {
+      "pagina": "Scope 12 keuring voor zonnestroominstallaties",
+      "url": "https://brandpreventietechniek.nl/scope-12-keuring/",
+      "samenvatting": "Brandpreventie Techniek keurt zonnestroominstallaties conform SCIOS Scope 12, van zonnepanelen en meterkast tot omvormers en optimizers."
+    },
+    {
+      "pagina": "Scope 8 keuring: arbeidsveiligheid elektrische installaties",
+      "url": "https://brandpreventietechniek.nl/scope-8-keuring/",
+      "samenvatting": "Brandpreventie Techniek voert SCIOS Scope 8 keuringen uit op bestaande elektrische installaties, gebaseerd op NEN 3140."
+    },
+    {
+      "pagina": "Brandwerende bescherming van stalen constructies",
+      "url": "https://brandpreventietechniek.nl/staalbekleding/",
+      "samenvatting": "Onbeschermd staal verliest bij brand snel zijn sterkte. Brandpreventie Techniek beschermt stalen constructies met brandwerende bekleding."
+    },
+    {
+      "pagina": "E-learning trainingen & cursussen voor brandveiligheid, veiligheid & arbo",
+      "url": "https://brandpreventietechniek.nl/trainingencursus/",
+      "samenvatting": "Een volledig e-learning aanbod met onder andere BHV, EHBO, BLS & AED, VCA en preventiemedewerker. Landelijk inzetbaar in Nederland en België."
+    },
+    {
+      "pagina": "Veiligheidsplan laten opstellen — integraal veiligheidsbeleid voor uw organisatie",
+      "url": "https://brandpreventietechniek.nl/veiligheidsplan/",
+      "samenvatting": "Brandpreventie Techniek ondersteunt organisaties met het opstellen van een compleet veiligheidsplan dat alle risico's en maatregelen in kaart brengt."
+    },
+    {
+      "pagina": "Welke brandblusser voor welke brand?",
+      "url": "https://brandpreventietechniek.nl/welke-brandblusser-voor-welke-brand/",
+      "samenvatting": "Schuim, poeder, CO2 of een blusmiddel voor vetbrand: welke brandblusser past bij welke brandklasse? Overzicht van klasse A, B, C, D en F voor bedrijven."
+    },
+    {
+      "pagina": "Werken bij Brandpreventie Techniek – samen werken aan een veilige toekomst",
+      "url": "https://brandpreventietechniek.nl/werkenbijbrandpreventietechniek/",
+      "samenvatting": "Loondienst of ZZP: bij Brandpreventie Techniek richten wij ons op langdurige samenwerkingen. Landelijk inzetbaar in Nederland en België."
+    },
+    {
+      "pagina": "Wettelijke verplichtingen blusmiddelen",
+      "url": "https://brandpreventietechniek.nl/wettelijke-verplichtingen/",
+      "samenvatting": "Welke wet- en regelgeving geldt voor blusmiddelen? Lees de wettelijke verplichtingen voor keuring en onderhoud, toegelicht door Brandpreventie Techniek."
+    }
+  ]
+}

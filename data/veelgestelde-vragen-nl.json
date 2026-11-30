@@ -1,0 +1,385 @@
+{
+  "bron": "https://brandpreventietechniek.nl/faq/",
+  "vragen": [
+    {
+      "vraag": "Wat zijn blusmiddelen?",
+      "antwoord": "Blusmiddelen zijn toestellen om een beginnende brand direct te bestrijden. Voorbeelden: schuim-, poeder- en CO2-blussers en brandslanghaspels. Ze vallen onder NEN-EN 3-7 en worden beheerd volgens NEN 2559.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Waarom is keuring van blusmiddelen belangrijk?",
+      "antwoord": "Jaarlijks onderhoud voorkomt falen tijdens een incident, borgt conformiteit en juiste plaatsing/bereikbaarheid. Zonder keuring kan dekking vervallen en neemt aansprakelijkheid toe.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Hoe vaak moeten blusmiddelen gekeurd worden?",
+      "antwoord": "Minimaal een keer per jaar volgens NEN 2559. Extra controle na verbouwing, functiewijziging of na inzet van het blusmiddel.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat houdt de keuring van blusmiddelen in?",
+      "antwoord": "Controle van druk/gewicht, slangen en koppelingen, borging en verzegeling, etikettering, plaatsing/bereikbaarheid en geschiktheid voor de brandklasse. U ontvangt een keuringscertificaat.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Waarom moeten de hoofdkranen van brandslanghaspels verzegeld zijn?",
+      "antwoord": "Om ongeoorloofd gebruik of dichtzetten te voorkomen. De verzegeling waarborgt directe inzetbaarheid en toont dat er niet is gemanipuleerd.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat gebeurt er als een blusmiddel niet wordt goedgekeurd?",
+      "antwoord": "Het toestel gaat buiten gebruik. Herstel of vervanging volgt afhankelijk van staat en leeftijd. Bevindingen worden vastgelegd in het rapport.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat is het verschil tussen onderhoud, inspectie en audit?",
+      "antwoord": "Inspectie: controleren en testen. Onderhoud: technisch nakijken en onderdelen vervangen. Audit: onafhankelijke toetsing door een externe partij.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Mag ik zelf navullen of hervullen?",
+      "antwoord": "Nee. Navullen gebeurt uitsluitend door een erkend onderhoudsbedrijf met gekeurde materialen en testapparatuur.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat moet ik doen na gebruik van een blusser?",
+      "antwoord": "Altijd direct laten keuren en hervullen. Een gebruikte blusser verliest druk en mag niet zonder inspectie teruggehangen worden.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat is de levensduur van een brandblusser?",
+      "antwoord": "Gemiddeld 10 tot 15 jaar. Daarna preventief vervangen, ook als het toestel nog functioneert.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat zijn de consequenties van het niet naleven van keuringseisen?",
+      "antwoord": "Mogelijke boetes, verlies van verzekeringsdekking, verhoogde aansprakelijkheid en bedrijfsstilstand. Ook veiligheidsrisico’s nemen toe.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Welke wetgeving is van toepassing in Nederland?",
+      "antwoord": "Besluit bouwwerken leefomgeving (Bbl), Arbobesluit en NEN-normen (o.a. NEN 2559, NEN 4001, NEN-EN 3-7). Werkgevers hebben zorgplicht voor doeltreffende brandbestrijdingsmiddelen.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat is de rol van de brandweer bij controles?",
+      "antwoord": "De brandweer of gemeente controleert voorzieningen. Bij tekortkomingen volgt een hersteltermijn. Wij ondersteunen bij herstel en rapportage.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat gebeurt er bij een afgekeurde inspectie?",
+      "antwoord": "U herstelt de punten binnen de gestelde termijn. Na aanpassingen kunnen wij een conformiteitsrapport opleveren.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Hoe weet ik of mijn installatie aan de norm voldoet?",
+      "antwoord": "U ontvangt een onderhoudsrapport en certificaat met verwijzing naar de toegepaste normen en bevindingen.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Mijn bedrijf is klein. Is dit echt nodig?",
+      "antwoord": "Ja. Ook kleine ondernemingen vallen onder het Arbobesluit en het Bbl. Wij maken het praktisch en kostenefficient.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Welke soorten brandblussers zijn er en waarvoor zijn ze bedoeld?",
+      "antwoord": "Schuim (A/B), poeder (A/B/C), CO2 (elektra, laboratoria) en vetblusser ABF (keuken). De keuze volgt uit de aanwezige brandklassen.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Hoe bepaal ik welke blusser ik nodig heb?",
+      "antwoord": "Op basis van een risicoanalyse, gebruiksfunctie, vloeroppervlak en brandklassen. Projectie conform NEN 4001. Wij adviseren ter plaatse.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Hoe kan ik blusmiddelen laten keuren?",
+      "antwoord": "Plan een afspraak via brandpreventietechniek.nl/contact of bel 055-203 2293. Een CCV REOB-erkende (deelgebied A1: onderhoud blusmiddelen) keurmeester komt op locatie.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Leveren jullie onderhoudscertificaten?",
+      "antwoord": "Ja. Na keuring ontvangt u een certificaat met unieke registraties. Dit voldoet aan de eisen van verzekeraars en toezichthouders.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Mijn verzekering vraagt een certificaat, leveren jullie dat?",
+      "antwoord": "Ja. Het onderhoudscertificaat voldoet als bewijs dat uw brandbeveiliging up-to-date is.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat als mijn certificaat is verlopen?",
+      "antwoord": "Dan voldoet u niet aan de eisen van het Arbobesluit en uw verzekeraar. Plan direct een keuring om continuiteit en dekking te borgen.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Ik ben verzekerd, dus een blusser is niet nodig. Klopt dat?",
+      "antwoord": "Nee. Verzekeraars kunnen uitkeren weigeren bij nalatigheid. Blusmiddelen en onderhoud blijven uw verantwoordelijkheid.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Zijn jullie officieel erkend?",
+      "antwoord": "Ja. Wij zijn een CCV REOB-erkend onderhoudsbedrijf, werken volgens ISO-kwaliteitsborging en met CE-gecertificeerde producten.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat is het belang van branddetectie?",
+      "antwoord": "Vroege detectie verkort de aanrijtijd, verbetert de ontruiming en beperkt schade. In utiliteit is dit vaak verplicht volgens de projectienorm.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat betekent zelfsluitendheid bij deuren?",
+      "antwoord": "Brandwerende deuren sluiten automatisch bij een brandmelding. Dit beperkt rook- en brandoverslag tussen compartimenten.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat is de relatie tussen ventilatie en brandveiligheid?",
+      "antwoord": "Ventilatie beinvloedt rookstromen. Koppel installaties aan de brandmeldinstallatie zodat kleppen sluiten en rook zich minder snel verspreidt.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Er is een afspraak gepland. Wat kan ik verwachten?",
+      "antwoord": "U ontvangt een bevestiging. De keurmeester controleert blusmiddelen en risico’s, bespreekt de bevindingen en u krijgt het rapport digitaal.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Hoe lang duurt de afspraak?",
+      "antwoord": "Gemiddeld 30 tot 90 minuten, afhankelijk van de pandgrootte en het aantal toestellen.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Zijn er kosten verbonden aan de check-up?",
+      "antwoord": "De inventarisatie is vaak gratis bij afname van diensten. Anders rekenen wij transparante tarieven; deze communiceren wij vooraf.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat gebeurt er na de afspraak?",
+      "antwoord": "U ontvangt een rapport met aanbevelingen en indien nodig een offerte voor onderhoud, vervanging of uitbreiding.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Hoe vaak moet mijn locatie worden gecontroleerd?",
+      "antwoord": "Minimaal jaarlijks. Extra controle bij functiewijziging, verbouwing of gewijzigd risico.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Ik heb een afspraak, maar geen tijd afgesproken.",
+      "antwoord": "Neem contact op met onze planning via 055-203 2293 of het contactformulier om het tijdstip te bevestigen.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Bieden jullie onderhoudscontracten aan?",
+      "antwoord": "Ja. Inclusief jaarlijkse herinnering, vaste tarieven en landelijke dekking.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Hoe zijn jullie aan mijn nummer gekomen?",
+      "antwoord": "Wij werken conform de AVG en gebruiken uitsluitend rechtmatig verkregen gegevens. U kunt bezwaar maken en inzage vragen.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Mijn huurbaas regelt de brandpreventie. Moet ik iets doen?",
+      "antwoord": "Vraag jaarlijks om keuringsbewijzen. Als gebruiker blijft u mede verantwoordelijk voor veilig gebruik en bereikbaarheid.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Ik werk vanuit huis. Wat is verstandig?",
+      "antwoord": "Advies: ten minste een 6L schuimblusser en een rookmelder per woonverdieping. Houd vluchtroutes vrij en test maandelijks.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Ik heb geen brandblusser. Wat moet ik doen?",
+      "antwoord": "Plan een risicoanalyse en laat passende blussers plaatsen. Wij adviseren en leveren conform norm.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Er ligt een brandblusser, maar niet van mij. Is dat een probleem?",
+      "antwoord": "Vraag om keuringsdocumenten. Bij ontbrekende documentatie: laten keuren of vervangen om aansprakelijkheid te beperken.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "De pandeigenaar heeft een haspel geplaatst. Ben ik dan klaar?",
+      "antwoord": "Nee. Check de onderhoudsrapporten en bereikbaarheid. U blijft verantwoordelijk voor de inzetbaarheid in uw bedrijfsvoering.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Ik heb nooit een keuring gehad. Wat nu?",
+      "antwoord": "Plan direct een eerste keuring. Zonder onderhoud is de werking niet gegarandeerd en kan dekking vervallen.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "We hebben een oude blusser die werkt. Mag die blijven?",
+      "antwoord": "Controleer de keurdatum en norm. Verlopen of verouderde toestellen vervangen wij preventief.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat als de datum op mijn blusser is verlopen?",
+      "antwoord": "Direct keuren of vervangen. Verlopen blussers zijn niet inzetbaar en vormen een risico bij calamiteiten en claims.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Waarom zijn rookmelders verplicht?",
+      "antwoord": "Rookmelders redden levens door vroege detectie. In woningen geldt een algemene verplichting per woonverdieping.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Waar moet ik rookmelders plaatsen?",
+      "antwoord": "Minimaal in de vluchtroute: hal en overloop. Plaats extra melders in woon- en slaapkamers voor een kortere detectietijd.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Waar moet ik rookmelders niet plaatsen?",
+      "antwoord": "Vermijd de badkamer, direct boven de kookplaat en naast ventilatieopeningen. Kies daar liever een hittemelder.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Waar moet ik hittemelders plaatsen?",
+      "antwoord": "In de keuken en technische ruimte, waar rookmelders vaak ongewenst alarm geven door stoom of stof.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Mijn rookmelder geeft vals alarm. Wat kan ik doen?",
+      "antwoord": "Reinig maandelijks, controleer de afstand tot stoombronnen en verplaats indien nodig. Test na reiniging.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Hoe moeten rookmelders worden getest en onderhouden?",
+      "antwoord": "Test maandelijks met de testknop, vervang de batterijen jaarlijks en vervang de melder na 10 jaar.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat is een slimme rookmelder?",
+      "antwoord": "Een melder die via een app waarschuwt en te koppelen is met andere melders of domotica voor synchronisatie en doormelding.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Welke diensten biedt Brandpreventie Techniek aan?",
+      "antwoord": "Wij verzorgen onderhoud en keuring van brandblussers, brandslanghaspels, AED’s, noodverlichting en EHBO/BHV-koffers, keuren arbeidsmiddelen en elektrische installaties (NEN 1010, NEN 3140, Scope 8/10/12), onderhouden en certificeren brandmeld- en ontruimingsinstallaties, leveren bouwkundige brandpreventie, droge blusleidingen, ventilatie- en kanaalreiniging, en bieden advies, ontruimingsplattegronden, evacuatie-, nood- en veiligheidsplannen, RI&E, gebruiksmeldingen, BHV-cursussen, trainingen en brandwachtservice.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Kan ik al mijn brandveiligheid bij een partij onderbrengen?",
+      "antwoord": "Ja. Wij ontzorgen u volledig: van blusmiddelen en installaties tot bouwkundige brandpreventie, advies en training. Met een onderhoudscontract krijgt u jaarlijkse herinneringen en een vast aanspreekpunt.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Werken jullie landelijk en ook in Belgie?",
+      "antwoord": "Wij werken door heel Nederland en zijn ook actief in Belgie (o.a. regio Antwerpen en Vlaanderen). Onze keurmeesters komen op locatie.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat is een NEN 1010-keuring?",
+      "antwoord": "NEN 1010 is de norm voor het ontwerp en de aanleg van laagspanningsinstallaties. Bij oplevering of uitbreiding toetsen wij of de elektrische installatie veilig is aangelegd.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat is een NEN 3140-keuring?",
+      "antwoord": "NEN 3140 betreft de periodieke inspectie en het onderhoud van bestaande elektrische installaties en arbeidsmiddelen. Zo blijft uw installatie aantoonbaar veilig conform het Arbobesluit.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat houden Scope 8, 10 en 12 in?",
+      "antwoord": "Dit zijn SCIOS-scopes: Scope 8 is de inspectie van elektrische arbeidsmiddelen, Scope 10 de inspectie van elektrische installaties op brandrisico, en Scope 12 de inspectie van zonnestroominstallaties (PV).",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Hoe vaak is een elektrische inspectie nodig?",
+      "antwoord": "De frequentie hangt af van het risico en eisen van uw verzekeraar; vaak jaarlijks tot elke drie jaar. Wij adviseren de juiste inspectietermijn voor uw situatie.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Onderhouden jullie ook AED’s?",
+      "antwoord": "Ja. Wij controleren de AED, de status van pads en batterij en de plaatsing, zodat het toestel bij een noodgeval direct inzetbaar is.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Waarom is noodverlichting keuren belangrijk?",
+      "antwoord": "Noodverlichting en vluchtwegaanduiding moeten bij stroomuitval blijven werken. Periodieke controle (o.a. conform NEN-EN 1838 en NEN 6088) borgt zichtbaarheid van vluchtroutes.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Controleren jullie EHBO- en BHV-koffers?",
+      "antwoord": "Ja. Wij controleren de inhoud op volledigheid en houdbaarheid en vullen aan waar nodig, zodat de koffer aan de eisen voldoet.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat is arbeidsmiddelen keuren?",
+      "antwoord": "Het periodiek keuren van gereedschappen en machines conform het Arbobesluit (elektrisch o.a. via NEN 3140), zodat arbeidsmiddelen veilig te gebruiken zijn.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Onderhouden jullie brandmeldinstallaties?",
+      "antwoord": "Ja. Wij onderhouden en beheren brandmeldinstallaties (o.a. conform NEN 2535 en NEN 2654-1) en verzorgen indien nodig de certificering.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat zijn beheerderstaken van een brandmeldinstallatie?",
+      "antwoord": "De beheerder (OBI) voert periodieke controles uit, registreert meldingen en storingen en houdt het logboek bij. Wij leiden beheerders op en kunnen de beheerderstaken overnemen.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Verzorgen jullie certificering van de ontruimingsinstallatie?",
+      "antwoord": "Ja. Wij certificeren ontruimingsalarminstallaties (o.a. conform NEN 2575) en brandmeldinstallaties, inclusief de vereiste documentatie.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat zijn brandwerende doorvoeren en afdichtingen?",
+      "antwoord": "Doorvoeren van leidingen en kabels door brandscheidingen moeten brandwerend worden afgedicht, zodat brand en rook zich niet tussen compartimenten verspreiden. Wij brengen deze aan conform o.a. NEN 6069.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat houdt staalbekleding in?",
+      "antwoord": "Het brandwerend bekleden van staalconstructies zodat de draagconstructie langer bestand is tegen brand en de vereiste brandwerendheid behaalt.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Leveren en onderhouden jullie branddeuren en brandkleppen?",
+      "antwoord": "Ja. Wij verzorgen branddeuren en brandkleppen en het periodieke onderhoud daarvan, zodat compartimentering en zelfsluitendheid gewaarborgd blijven.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Wat is een droge blusleiding?",
+      "antwoord": "Een vaste leiding in een gebouw waarop de brandweer bij een brand water kan aansluiten om hoger gelegen verdiepingen snel te bereiken.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Moet een droge blusleiding worden gekeurd?",
+      "antwoord": "Ja. Een droge blusleiding wordt periodiek onderhouden en afgeperst (druktest) conform NEN 1594, zodat de leiding bij inzet betrouwbaar functioneert.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Leggen jullie ook nieuwe droge blusleidingen aan?",
+      "antwoord": "Ja. Wij verzorgen aanleg, onderhoud, afpersen en ook hoge druk droge blusleidingen (HDDBL).",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Kunnen jullie een ontruimings- of veiligheidsplan opstellen?",
+      "antwoord": "Ja. Wij stellen ontruimingsplattegronden, evacuatieplannen, noodplannen en complete veiligheidsplannen op conform o.a. NEN 8112 en NEN 1414.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Verzorgen jullie een RI&E?",
+      "antwoord": "Ja. Wij stellen een Risico-Inventarisatie en -Evaluatie (RI&E) op inclusief toetsing door een gecertificeerde kerndeskundige, conform de Arbowet.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Kunnen jullie de gebruiksmelding brandveilig gebruik regelen?",
+      "antwoord": "Ja. Wij verzorgen de gebruiksmelding conform het Besluit bouwwerken leefomgeving (Bbl), inclusief plattegronden en indien gewenst de indiening via het DSO.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Bieden jullie BHV-cursussen en trainingen aan?",
+      "antwoord": "Ja. Via de BPT Academy verzorgen wij BHV-basiscursussen en herhalingen en overige brandveiligheidstrainingen, op locatie of op afspraak.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Kan ik een brandwacht inhuren?",
+      "antwoord": "Ja. Wij leveren rijksgediplomeerde brandwachten, 24/7 inzetbaar in heel Nederland, onder andere bij uitval van installaties, heetwerk en evenementen.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    },
+    {
+      "vraag": "Doen jullie ook ventilatie- en kanaalreiniging?",
+      "antwoord": "Ja. Wij reinigen en onderhouden mechanische ventilatiesystemen en luchtkanalen, wat bijdraagt aan brandveiligheid en een gezond binnenklimaat.",
+      "bron": "https://brandpreventietechniek.nl/faq/"
+    }
+  ]
+}

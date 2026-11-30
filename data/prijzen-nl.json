@@ -1,0 +1,636 @@
+{
+  "bron": "https://brandpreventietechniek.nl/prijzenlijst/",
+  "prijslijstversie": "16-11-2026",
+  "valuta": "EUR",
+  "btw": "exclusief btw",
+  "opmerking": "Prijzen zijn indicatief en exclusief btw; de offerte is leidend. Bij verschil geldt de prijzenlijst op de website.",
+  "items": [
+    {
+      "id": "bpt-blusmiddelen-01",
+      "omschrijving": "Draagbare blusmiddelen – Jaarlijks onderhoud en keuring (all-in)",
+      "staffel": "1–5",
+      "norm": "NEN 2559",
+      "prijs_eur_excl_btw": 32.5
+    },
+    {
+      "id": "bpt-blusmiddelen-02",
+      "omschrijving": "Draagbare blusmiddelen – Jaarlijks onderhoud en keuring (all-in)",
+      "staffel": "6–10",
+      "norm": "NEN 2559",
+      "prijs_eur_excl_btw": 26.0
+    },
+    {
+      "id": "bpt-blusmiddelen-03",
+      "omschrijving": "Draagbare blusmiddelen – Jaarlijks onderhoud en keuring (all-in)",
+      "staffel": "11–15",
+      "norm": "NEN 2559",
+      "prijs_eur_excl_btw": 22.75
+    },
+    {
+      "id": "bpt-blusmiddelen-04",
+      "omschrijving": "Draagbare blusmiddelen – Jaarlijks onderhoud en keuring (all-in)",
+      "staffel": "16+",
+      "norm": "NEN 2559",
+      "prijs_eur_excl_btw": 16.25
+    },
+    {
+      "id": "bpt-blusmiddelen-05",
+      "omschrijving": "Draagbare blusmiddelen – Vijfjaarlijks onderhoud + blusstofvervanging",
+      "norm": "NEN 2559",
+      "prijs_eur_excl_btw": 34.95
+    },
+    {
+      "id": "bpt-haspels-01",
+      "omschrijving": "Brandslanghaspels – Jaarlijks onderhoud en keuring (all-in)",
+      "staffel": "1–5",
+      "norm": "NEN-EN 671-3",
+      "prijs_eur_excl_btw": 35.0
+    },
+    {
+      "id": "bpt-haspels-02",
+      "omschrijving": "Brandslanghaspels – Jaarlijks onderhoud en keuring (all-in)",
+      "staffel": "6–10",
+      "norm": "NEN-EN 671-3",
+      "prijs_eur_excl_btw": 32.5
+    },
+    {
+      "id": "bpt-haspels-03",
+      "omschrijving": "Brandslanghaspels – Jaarlijks onderhoud en keuring (all-in)",
+      "staffel": "11–15",
+      "norm": "NEN-EN 671-3",
+      "prijs_eur_excl_btw": 29.5
+    },
+    {
+      "id": "bpt-haspels-04",
+      "omschrijving": "Brandslanghaspels – Jaarlijks onderhoud en keuring (all-in)",
+      "staffel": "16+",
+      "norm": "NEN-EN 671-3",
+      "prijs_eur_excl_btw": 22.5
+    },
+    {
+      "id": "bpt-haspels-05",
+      "omschrijving": "Brandslanghaspels – Vijfjaarlijks onderhoud + beproeven",
+      "norm": "NEN-EN 671-1",
+      "prijs_eur_excl_btw": 45.0
+    },
+    {
+      "id": "bpt-ehbo-controle-01",
+      "omschrijving": "EHBO / BHV-koffers – Controle volgens richtlijnen Oranje Kruis",
+      "staffel": "1–3",
+      "prijs_eur_excl_btw": 19.95
+    },
+    {
+      "id": "bpt-ehbo-controle-02",
+      "omschrijving": "EHBO / BHV-koffers – Controle volgens richtlijnen Oranje Kruis",
+      "staffel": "4–10",
+      "prijs_eur_excl_btw": 17.5
+    },
+    {
+      "id": "bpt-ehbo-controle-03",
+      "omschrijving": "EHBO / BHV-koffers – Controle volgens richtlijnen Oranje Kruis",
+      "staffel": "11–50",
+      "prijs_eur_excl_btw": 14.75
+    },
+    {
+      "id": "bpt-noodverlichting-controle-01",
+      "omschrijving": "Noodverlichting – Controle en keuring noodverlichting",
+      "staffel": "1–3",
+      "norm": "NEN-EN 50172 / NEN-EN 1838",
+      "prijs_eur_excl_btw": 29.75
+    },
+    {
+      "id": "bpt-noodverlichting-controle-02",
+      "omschrijving": "Noodverlichting – Controle en keuring noodverlichting",
+      "staffel": "4–10",
+      "norm": "NEN-EN 50172 / NEN-EN 1838",
+      "prijs_eur_excl_btw": 22.75
+    },
+    {
+      "id": "bpt-noodverlichting-controle-03",
+      "omschrijving": "Noodverlichting – Controle en keuring noodverlichting",
+      "staffel": "11–50",
+      "norm": "NEN-EN 50172 / NEN-EN 1838",
+      "prijs_eur_excl_btw": 14.95
+    },
+    {
+      "id": "bpt-blusdekens-controle-01",
+      "omschrijving": "Blusdekens – Controledienst blusdeken (incl. controle-etiket)",
+      "prijs_eur_excl_btw": 14.95
+    },
+    {
+      "id": "bpt-brandmelders-controle-01",
+      "omschrijving": "Brandmelders – Controle en keuring brandmelders",
+      "staffel": "1–10",
+      "prijs_eur_excl_btw": 15.0
+    },
+    {
+      "id": "bpt-brandmelders-controle-02",
+      "omschrijving": "Brandmelders – Controle en keuring brandmelders",
+      "staffel": "11–30",
+      "prijs_eur_excl_btw": 11.5
+    },
+    {
+      "id": "bpt-arbeidsmiddelen-01",
+      "omschrijving": "Arbeidsmiddelen – Keuring arbeidsmiddelen NEN 3140",
+      "staffel": "1–19",
+      "norm": "NEN 3140",
+      "prijs_eur_excl_btw": 17.5
+    },
+    {
+      "id": "bpt-arbeidsmiddelen-02",
+      "omschrijving": "Arbeidsmiddelen – Keuring arbeidsmiddelen NEN 3140",
+      "staffel": "20–39",
+      "norm": "NEN 3140",
+      "prijs_eur_excl_btw": 15.0
+    },
+    {
+      "id": "bpt-arbeidsmiddelen-03",
+      "omschrijving": "Arbeidsmiddelen – Keuring arbeidsmiddelen NEN 3140",
+      "staffel": "40–69",
+      "norm": "NEN 3140",
+      "prijs_eur_excl_btw": 12.5
+    },
+    {
+      "id": "bpt-arbeidsmiddelen-04",
+      "omschrijving": "Arbeidsmiddelen – Keuring arbeidsmiddelen NEN 3140",
+      "staffel": "70–99",
+      "norm": "NEN 3140",
+      "prijs_eur_excl_btw": 10.0
+    },
+    {
+      "id": "bpt-vetblussers-01",
+      "omschrijving": "Brandblusser vet 6 L PFAS-vrij",
+      "prijs_eur_excl_btw": 210.0
+    },
+    {
+      "id": "bpt-pfas-01",
+      "omschrijving": "Schuimblusser PFAS-vrij — Milieukeur — 6 L (basis) ✔ PFAS-vrij",
+      "prijs_eur_excl_btw": 199.95
+    },
+    {
+      "id": "bpt-pfas-02",
+      "omschrijving": "Schuimblusser PFAS-vrij — Milieukeur — 6 L (compleet pakket) ✔ PFAS-vrij",
+      "prijs_eur_excl_btw": 249.95
+    },
+    {
+      "id": "bpt-poeder-01",
+      "omschrijving": "Brandblusser PG12K | poeder | incl. keuring",
+      "prijs_eur_excl_btw": 199.95
+    },
+    {
+      "id": "bpt-poeder-02",
+      "omschrijving": "Brandblusser PG9K | poeder | incl. keuring",
+      "prijs_eur_excl_btw": 169.95
+    },
+    {
+      "id": "bpt-poeder-03",
+      "omschrijving": "Brandblusser PG6K | poeder | incl. keuring",
+      "prijs_eur_excl_btw": 139.95
+    },
+    {
+      "id": "bpt-poeder-04",
+      "omschrijving": "Brandblusser PG3K | poeder | incl. keuring",
+      "prijs_eur_excl_btw": 79.95
+    },
+    {
+      "id": "bpt-poeder-05",
+      "omschrijving": "Brandblusser PG2K | poeder | incl. keuring",
+      "prijs_eur_excl_btw": 54.95
+    },
+    {
+      "id": "bpt-poeder-06",
+      "omschrijving": "Brandblusser PG1K | poeder | incl. keuring",
+      "prijs_eur_excl_btw": 49.95
+    },
+    {
+      "id": "bpt-co2-02",
+      "omschrijving": "CO₂ – Brandblusser CO₂ 5 kg incl. pictogram, gebruiksaanwijzing en installatie (adviesprijs € 263,94) – art. 81819125",
+      "prijs_eur_excl_btw": 219.95
+    },
+    {
+      "id": "bpt-co2-03",
+      "omschrijving": "CO₂ – Brandblusser CO₂ 2 kg incl. 1 jaar keuring – art. BBC2",
+      "prijs_eur_excl_btw": 169.95
+    },
+    {
+      "id": "bpt-co2-04",
+      "omschrijving": "CO₂ – Brandblusser CO₂ 5 kg incl. 1 jaar keuring – art. BBC5",
+      "prijs_eur_excl_btw": 199.95
+    },
+    {
+      "id": "bpt-blussers-schuimvet-01",
+      "omschrijving": "Fayron brandblusser schuim 6 L PFAS-vrij",
+      "prijs_eur_excl_btw": 199.95
+    },
+    {
+      "id": "bpt-blussers-schuimvet-02",
+      "omschrijving": "Brandblusser lithium schuim 6 L PFAS-vrij",
+      "prijs_eur_excl_btw": 239.95
+    },
+    {
+      "id": "bpt-blussers-schuimvet-04",
+      "omschrijving": "Brandblusser schuim 6 L vorstvrij",
+      "prijs_eur_excl_btw": 249.95
+    },
+    {
+      "id": "bpt-blussers-schuimvet-05",
+      "omschrijving": "Brandblusser schuim 9 L vorstvrij",
+      "prijs_eur_excl_btw": 299.95
+    },
+    {
+      "id": "bpt-blussers-poederco2-01",
+      "omschrijving": "Brandblusser poeder 6 kg",
+      "prijs_eur_excl_btw": 149.95
+    },
+    {
+      "id": "bpt-blussers-poederco2-02",
+      "omschrijving": "Brandblusser CO₂ 2 kg",
+      "prijs_eur_excl_btw": 174.95
+    },
+    {
+      "id": "bpt-blussers-poederco2-03",
+      "omschrijving": "Fayron brandblusser CO₂ 5 kg",
+      "prijs_eur_excl_btw": 199.95
+    },
+    {
+      "id": "bpt-blussers-poederco2-04",
+      "omschrijving": "Fayron Premium brandblusser poeder 6 kg ABC",
+      "prijs_eur_excl_btw": 165.0
+    },
+    {
+      "id": "bpt-blussers-poederco2-05",
+      "omschrijving": "Fayron Premium brandblusser CO₂ 2 kg",
+      "prijs_eur_excl_btw": 175.0
+    },
+    {
+      "id": "bpt-blussers-poederco2-06",
+      "omschrijving": "Fayron Premium brandblusser CO₂ 5 kg",
+      "prijs_eur_excl_btw": 199.0
+    },
+    {
+      "id": "bpt-blussers-poederco2-07",
+      "omschrijving": "Fayron Premium pakket poeder 6 kg ABC — incl. pictogram, bord en installatie",
+      "prijs_eur_excl_btw": 199.0
+    },
+    {
+      "id": "bpt-blussers-poederco2-08",
+      "omschrijving": "Fayron Premium pakket CO₂ 2 kg — incl. pictogram, bord en installatie",
+      "prijs_eur_excl_btw": 215.0
+    },
+    {
+      "id": "bpt-blussers-poederco2-09",
+      "omschrijving": "Fayron Premium pakket CO₂ 5 kg — incl. pictogram, bord en installatie",
+      "prijs_eur_excl_btw": 235.0
+    },
+    {
+      "id": "bpt-blussers-compact-01",
+      "omschrijving": "Brandblusser poeder 2 kg",
+      "prijs_eur_excl_btw": 84.95
+    },
+    {
+      "id": "bpt-blussers-compact-02",
+      "omschrijving": "Brandblusser schuim 2 L",
+      "prijs_eur_excl_btw": 94.95
+    },
+    {
+      "id": "bpt-ehbo-art-01",
+      "omschrijving": "B+ EHBO/BHV verbandkoffer B compleet — Fayron",
+      "prijs_eur_excl_btw": 47.5
+    },
+    {
+      "id": "bpt-ehbo-art-02",
+      "omschrijving": "EHBO/BHV verbandkoffer B compleet — Fayron + pictogram",
+      "prijs_eur_excl_btw": 60.0
+    },
+    {
+      "id": "bpt-ehbo-art-03",
+      "omschrijving": "A+ EHBO/BHV verbandkoffer B compleet — Fayron",
+      "prijs_eur_excl_btw": 60.0
+    },
+    {
+      "id": "bpt-ehbo-art-04",
+      "omschrijving": "B+ EHBO/BHV verbandkoffer A compleet — Fayron, Oranje Kruis",
+      "prijs_eur_excl_btw": 75.0
+    },
+    {
+      "id": "bpt-ehbo-art-05",
+      "omschrijving": "EHBO/BHV verbandkoffer A compleet — Fayron, Oranje Kruis + pictogram",
+      "prijs_eur_excl_btw": 95.0
+    },
+    {
+      "id": "bpt-ehbo-art-06",
+      "omschrijving": "A EHBO/BHV verbandkoffer A compleet — Fayron, Oranje Kruis",
+      "prijs_eur_excl_btw": 99.95
+    },
+    {
+      "id": "bpt-ehbo-art-07",
+      "omschrijving": "A+ EHBO/BHV verbandkoffer A compleet — Fayron, Oranje Kruis, incl. pvc-pictogram en montage (indien gewenst)",
+      "prijs_eur_excl_btw": 115.0
+    },
+    {
+      "id": "bpt-ehbo-art-08",
+      "omschrijving": "EHBO/BHV verbandkoffer A compleet — Fayron, Oranje Kruis + pictogram",
+      "prijs_eur_excl_btw": 135.0
+    },
+    {
+      "id": "bpt-ehbo-art-09",
+      "omschrijving": "Pleisterautomaat dispenser — detectie",
+      "prijs_eur_excl_btw": 64.95
+    },
+    {
+      "id": "bpt-ehbo-art-10",
+      "omschrijving": "Blauwe wondpleisterstrips — detectie",
+      "prijs_eur_excl_btw": 7.5
+    },
+    {
+      "id": "bpt-noodverlichting-art-01",
+      "omschrijving": "Noodverlichting kantelbaar, opbouw — incl. accu en keuring",
+      "prijs_eur_excl_btw": 135.0
+    },
+    {
+      "id": "bpt-noodverlichting-art-02",
+      "omschrijving": "Noodverlichting opbouw — incl. accu en keuring",
+      "prijs_eur_excl_btw": 120.0
+    },
+    {
+      "id": "bpt-noodverlichting-art-03",
+      "omschrijving": "Noodverlichting inbouw systeemplafond — incl. keuring",
+      "prijs_eur_excl_btw": 125.0
+    },
+    {
+      "id": "bpt-haspel-art-01",
+      "omschrijving": "Brandslanghaspel 20 meter",
+      "prijs_eur_excl_btw": 799.0
+    },
+    {
+      "id": "bpt-haspel-art-02",
+      "omschrijving": "Brandslanghaspel 30 meter",
+      "prijs_eur_excl_btw": 899.0
+    },
+    {
+      "id": "bpt-aed-01",
+      "omschrijving": "AED Reanibex 100 volautomaat — 7 jaar garantie",
+      "prijs_eur_excl_btw": 1350.0
+    },
+    {
+      "id": "bpt-aed-02",
+      "omschrijving": "AED-elektroden Reanibex 100",
+      "prijs_eur_excl_btw": 125.0
+    },
+    {
+      "id": "bpt-aed-03",
+      "omschrijving": "AED-batterij Reanibex 100",
+      "prijs_eur_excl_btw": 349.95
+    },
+    {
+      "id": "bpt-aed-04",
+      "omschrijving": "AED-binnenkast",
+      "prijs_eur_excl_btw": 149.95
+    },
+    {
+      "id": "bpt-aed-05",
+      "omschrijving": "AED-buitenkast — onverwarmd",
+      "prijs_eur_excl_btw": 249.95
+    },
+    {
+      "id": "bpt-aed-06",
+      "omschrijving": "AED-buitenkast — verwarmd",
+      "prijs_eur_excl_btw": 389.95
+    },
+    {
+      "id": "bpt-aed-07",
+      "omschrijving": "AED-rugzak",
+      "prijs_eur_excl_btw": 85.0
+    },
+    {
+      "id": "bpt-melders-01",
+      "omschrijving": "A Blusdeken Fayron 1,80 × 1,20 m incl. controle-etiket",
+      "prijs_eur_excl_btw": 54.95
+    },
+    {
+      "id": "bpt-melders-02",
+      "omschrijving": "A+ Blusdeken Fayron 1,80 × 1,80 m incl. controle-etiket",
+      "prijs_eur_excl_btw": 64.95
+    },
+    {
+      "id": "bpt-melders-03",
+      "omschrijving": "B+ Blusdeken Fayron incl. controle-etiket",
+      "prijs_eur_excl_btw": 39.95
+    },
+    {
+      "id": "bpt-melders-04",
+      "omschrijving": "Fayron all-in-one melder",
+      "prijs_eur_excl_btw": 175.0
+    },
+    {
+      "id": "bpt-melders-05",
+      "omschrijving": "Fayron Smart rookmelder — 10 jr batterij",
+      "prijs_eur_excl_btw": 150.0
+    },
+    {
+      "id": "bpt-melders-06",
+      "omschrijving": "Fayron Smart hittemelder — 10 jr batterij",
+      "prijs_eur_excl_btw": 150.0
+    },
+    {
+      "id": "bpt-melders-07",
+      "omschrijving": "Fayron Smart CO-melder — 10 jr batterij",
+      "prijs_eur_excl_btw": 160.0
+    },
+    {
+      "id": "bpt-melders-08",
+      "omschrijving": "Melder-module voor doorschakelen",
+      "prijs_eur_excl_btw": 45.0
+    },
+    {
+      "id": "bpt-melders-09",
+      "omschrijving": "Koppelbare hittemelder FireAngel HT-630-EUT (zonder W2-module)",
+      "prijs_eur_excl_btw": 150.0
+    },
+    {
+      "id": "bpt-melders-10",
+      "omschrijving": "Koppelbare koolmonoxidemelder FireAngel NM-CO-10X-INT (zonder W2-module)",
+      "prijs_eur_excl_btw": 170.0
+    },
+    {
+      "id": "bpt-melders-11",
+      "omschrijving": "Koppelbare rookmelder FireAngel WST-630-BNLT (P-LINE, zonder W2-module)",
+      "prijs_eur_excl_btw": 150.0
+    },
+    {
+      "id": "bpt-melders-12",
+      "omschrijving": "Locatieschakelaar FireAngel",
+      "prijs_eur_excl_btw": 97.5
+    },
+    {
+      "id": "bpt-melders-13",
+      "omschrijving": "Niet-koppelbare hittemelder FireAngel FA6215-INT",
+      "prijs_eur_excl_btw": 95.0
+    },
+    {
+      "id": "bpt-melders-14",
+      "omschrijving": "Niet-koppelbare koolmonoxidemelder FireAngel FA3820-EUX10",
+      "prijs_eur_excl_btw": 110.0
+    },
+    {
+      "id": "bpt-melders-15",
+      "omschrijving": "Niet-koppelbare rookmelder FireAngel SB5-INT",
+      "prijs_eur_excl_btw": 95.0
+    },
+    {
+      "id": "bpt-melders-16",
+      "omschrijving": "W2-module FireAngel voor doorschakelen",
+      "prijs_eur_excl_btw": 50.0
+    },
+    {
+      "id": "bpt-melders-17",
+      "omschrijving": "Wi-Safe 2 internet gateway WG-2-INT FireAngel",
+      "prijs_eur_excl_btw": 149.95
+    },
+    {
+      "id": "bpt-borden-01",
+      "omschrijving": "Gebruiksaanwijzingsbord schuim",
+      "prijs_eur_excl_btw": 12.5
+    },
+    {
+      "id": "bpt-borden-02",
+      "omschrijving": "Gebruiksaanwijzingsbord poeder",
+      "prijs_eur_excl_btw": 12.5
+    },
+    {
+      "id": "bpt-borden-03",
+      "omschrijving": "Gebruiksaanwijzingsbord CO₂",
+      "prijs_eur_excl_btw": 12.5
+    },
+    {
+      "id": "bpt-borden-04",
+      "omschrijving": "Gebruiksaanwijzingsbord water",
+      "prijs_eur_excl_btw": 12.5
+    },
+    {
+      "id": "bpt-borden-05",
+      "omschrijving": "Pictogram 15 × 15 cm brandblusser",
+      "prijs_eur_excl_btw": 15.0
+    },
+    {
+      "id": "bpt-borden-06",
+      "omschrijving": "Pictogram 15 × 15 cm EHBO",
+      "prijs_eur_excl_btw": 15.0
+    },
+    {
+      "id": "bpt-borden-07",
+      "omschrijving": "Pictogram 20 × 20 cm brandslanghaspel",
+      "prijs_eur_excl_btw": 15.0
+    },
+    {
+      "id": "bpt-borden-08",
+      "omschrijving": "Pictogram vlam — pvc — incl. plaatsing",
+      "prijs_eur_excl_btw": 15.0
+    },
+    {
+      "id": "bpt-borden-09",
+      "omschrijving": "Pictogram BHV — pvc — incl. plaatsing",
+      "prijs_eur_excl_btw": 15.0
+    },
+    {
+      "id": "bpt-borden-10",
+      "omschrijving": "Pictogram vlam + gebruiksaanwijzingsbord (schuim, vet, CO₂, poeder of water)",
+      "prijs_eur_excl_btw": 25.0
+    },
+    {
+      "id": "bpt-borden-11",
+      "omschrijving": "Ophangbeugel blusmiddel",
+      "prijs_eur_excl_btw": 6.5
+    },
+    {
+      "id": "bpt-installatie-01",
+      "omschrijving": "Afvoerkosten schuim- of CO₂-blusser",
+      "prijs_eur_excl_btw": 15.0
+    },
+    {
+      "id": "bpt-installatie-02",
+      "omschrijving": "Afvoeren poederblusser",
+      "prijs_eur_excl_btw": 15.0
+    },
+    {
+      "id": "bpt-installatie-03",
+      "omschrijving": "Installatie blusdeken of EHBO-koffer",
+      "prijs_eur_excl_btw": 9.95
+    },
+    {
+      "id": "bpt-installatie-04",
+      "omschrijving": "Installatie draagbaar blusmiddel",
+      "prijs_eur_excl_btw": 15.0
+    },
+    {
+      "id": "bpt-installatie-05",
+      "omschrijving": "Installatiekosten per uur brandbeveiliging",
+      "prijs_eur_excl_btw": 79.5
+    },
+    {
+      "id": "bpt-installatie-06",
+      "omschrijving": "All-in installatie noodverlichting incl. elektra-aansluitpunt (max. 10 m)",
+      "prijs_eur_excl_btw": 140.0
+    },
+    {
+      "id": "bpt-installatie-07",
+      "omschrijving": "All-in plaatsing noodverlichting met bestaand aansluitpunt",
+      "prijs_eur_excl_btw": 80.0
+    },
+    {
+      "id": "bpt-overig-21",
+      "omschrijving": "Onderhoud droge blusleiding (per aansluitpunt)",
+      "prijs_eur_excl_btw": 12.5
+    },
+    {
+      "id": "bpt-overig-22",
+      "omschrijving": "Onderhoud hydrant/brandkraan",
+      "prijs_eur_excl_btw": 49.5
+    },
+    {
+      "id": "bpt-overig-23",
+      "omschrijving": "BPT Academy — e-learning cursus",
+      "prijs_eur_excl_btw": 75.0
+    },
+    {
+      "id": "bpt-overig-24",
+      "omschrijving": "Onderhoud mechanische ventilatie & kanaalreiniging — per standaard woning (all-in)",
+      "prijs_eur_excl_btw": 149.0
+    },
+    {
+      "id": "bpt-acties-10",
+      "omschrijving": "Brandblusser CO₂ 5 kg",
+      "prijs_eur_excl_btw": 263.94
+    },
+    {
+      "id": "bpt-acties-14",
+      "omschrijving": "Fayron brandblusser poeder 6 kg",
+      "prijs_eur_excl_btw": 215.94
+    },
+    {
+      "id": "bpt-acties-15",
+      "omschrijving": "Fayron brandblusser schuim 6 L PFAS-vrij",
+      "prijs_eur_excl_btw": 299.94
+    },
+    {
+      "id": "bpt-acties-16",
+      "omschrijving": "Brandblusser lithium schuim 6 L PFAS-vrij",
+      "prijs_eur_excl_btw": 299.94
+    },
+    {
+      "id": "bpt-acties-17",
+      "omschrijving": "Brandblusser vet 6 L PFAS-vrij",
+      "prijs_eur_excl_btw": 318.0
+    },
+    {
+      "id": "bpt-acties-12",
+      "omschrijving": "Brandhaspel jaarlijkse keuring + 5-jaarlijks beproeven, incl. uitgebreid onderhoud, pictogram & gebruiksaanwijzingsbord",
+      "prijs_eur_excl_btw": 145.0
+    },
+    {
+      "id": "bpt-acties-13",
+      "omschrijving": "Brandhaspel jaarlijkse keuring + 5-jaarlijks beproeven, incl. uitgebreid onderhoud",
+      "prijs_eur_excl_btw": 125.0
+    }
+  ]
+}
