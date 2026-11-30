@@ -54,4 +54,8 @@ De gegevens worden elke maand automatisch bijgewerkt vanaf de websites (de check
 - Nederland: https://brandpreventietechniek.nl/offerte-aanvragen/
 - België: https://brandpreventietechniek.be/offerte-aanvragen/
 
+## Licentie en bronvermelding
+
+CC BY 4.0: vrij te gebruiken met bronvermelding "Brandpreventie Techniek B.V." en een link naar de website. Logo's en merknamen vallen hier niet onder. Zie [`LICENSE`](LICENSE). Ook bekend op [Wikidata](https://www.wikidata.org/wiki/Q142340733).
+
 _Laatst bijgewerkt: 30 november 2026._

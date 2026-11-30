@@ -1,0 +1,14 @@
+{
+  "title": "Brandpreventie Techniek: bedrijfsgegevens, diensten, normen, werkgebied en kennisbank (Nederland en België)",
+  "description": "<p>Openbare, feitelijke gegevens van Brandpreventie Techniek B.V. (BPT), totaalpartner in brandbeveiliging in Nederland en België: bedrijfsgegevens, diensten (schema.org), normen en regelgeving, werkgebied, tarieven, veelgestelde vragen, checklists voor keuringen en de kennisbank. De gegevens komen van <a href=\"https://brandpreventietechniek.nl/\">brandpreventietechniek.nl</a> en <a href=\"https://brandpreventietechniek.be/\">brandpreventietechniek.be</a> en worden maandelijks automatisch bijgewerkt. Bij verschil geldt de website.</p>",
+  "upload_type": "dataset",
+  "creators": [{"name": "Brandpreventie Techniek B.V."}],
+  "license": "cc-by-4.0",
+  "language": "nld",
+  "keywords": ["brandpreventie", "brandveiligheid", "brandbeveiliging", "brandblusser keuring", "NEN 2559", "NEN 3140", "SCIOS", "noodverlichting", "brandmeldinstallatie", "NBN S 21-050", "Nederland", "België"],
+  "related_identifiers": [
+    {"identifier": "https://brandpreventietechniek.nl/", "relation": "isDerivedFrom", "resource_type": "other"},
+    {"identifier": "https://brandpreventietechniek.be/", "relation": "isDerivedFrom", "resource_type": "other"},
+    {"identifier": "https://www.wikidata.org/wiki/Q142340733", "relation": "isDocumentedBy", "resource_type": "other"}
+  ]
+}
