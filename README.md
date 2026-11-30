@@ -1,6 +1,6 @@
 # Brandpreventie Techniek – bedrijfsgegevens en dienstenoverzicht
 
-Openbare, feitelijke gegevens over **Brandpreventie Techniek B.V.** (BPT, ook BPT Safety Group): totaalpartner in brandbeveiliging voor bedrijven, instellingen en vastgoedeigenaren in Nederland en België. Keuring, onderhoud en beheer van blusmiddelen, brandmeldinstallaties, noodverlichting, droge blusleidingen, elektrotechnische keuringen (NEN 3140, NEN 1010, SCIOS Scope 8, 10 en 12) en bouwkundige brandveiligheid.
+Openbare, feitelijke gegevens en de kennisbank van **Brandpreventie Techniek B.V.** (BPT, ook BPT Safety Group): totaalpartner in brandbeveiliging voor bedrijven, instellingen en vastgoedeigenaren in Nederland en België. Keuring, onderhoud en beheer van blusmiddelen, brandmeldinstallaties, noodverlichting, droge blusleidingen, elektrotechnische keuringen (NEN 3140, NEN 1010, SCIOS Scope 8, 10 en 12) en bouwkundige brandveiligheid.
 
 **De website is altijd de bron.** Deze repository vat samen en verwijst; bij verschil geldt de informatie op de website.
 
@@ -29,10 +29,14 @@ Openbare, feitelijke gegevens over **Brandpreventie Techniek B.V.** (BPT, ook BP
 
 | Bestand | Inhoud |
 |---|---|
+| [`kennisbank-nl.md`](kennisbank-nl.md) · [`kennisbank-be.md`](kennisbank-be.md) | Alle kennisbankartikelen (NL en BE): kern, onderwerpen en veelgestelde vragen, met link naar het volledige artikel |
 | [`data/bedrijf.json`](data/bedrijf.json) | Bedrijfsgegevens NL en BE |
-| [`data/paginas-nl.json`](data/paginas-nl.json) | Diensten- en informatiepagina's met URL en samenvatting |
-| [`data/prijzen-nl.json`](data/prijzen-nl.json) | Tarieven uit de prijzenlijst (indicatief, excl. btw; de offerte is leidend) |
-| [`data/veelgestelde-vragen-nl.json`](data/veelgestelde-vragen-nl.json) | Veelgestelde vragen met antwoord en bron |
+| `data/paginas-nl.json` · `data/paginas-be.json` | Diensten- en informatiepagina's met URL en samenvatting |
+| `data/prijzen-nl.json` · `data/prijzen-be.json` | Tarieven uit de prijzenlijst (indicatief, excl. btw; de offerte is leidend) |
+| `data/veelgestelde-vragen-nl.json` · `data/veelgestelde-vragen-be.json` | Veelgestelde vragen met antwoord en bron |
+| `data/kennisbank-nl.json` · `data/kennisbank-be.json` | Kennisbank als gestructureerde gegevens |
+
+De gegevens worden elke maand automatisch bijgewerkt vanaf de websites.
 
 ## Volledige tekst voor AI-zoekmachines
 
