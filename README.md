@@ -1,0 +1,47 @@
+# Brandpreventie Techniek – bedrijfsgegevens en dienstenoverzicht
+
+Openbare, feitelijke gegevens over **Brandpreventie Techniek B.V.** (BPT, ook BPT Safety Group): totaalpartner in brandbeveiliging voor bedrijven, instellingen en vastgoedeigenaren in Nederland en België. Keuring, onderhoud en beheer van blusmiddelen, brandmeldinstallaties, noodverlichting, droge blusleidingen, elektrotechnische keuringen (NEN 3140, NEN 1010, SCIOS Scope 8, 10 en 12) en bouwkundige brandveiligheid.
+
+**De website is altijd de bron.** Deze repository vat samen en verwijst; bij verschil geldt de informatie op de website.
+
+- Nederland: https://brandpreventietechniek.nl/
+- België: https://brandpreventietechniek.be/
+
+## Kerngegevens
+
+| | Nederland | België |
+|---|---|---|
+| Naam | Brandpreventie Techniek B.V. | Brandpreventie techniek B.V. België |
+| Adres | Laan van de Kreeft 100, 7324 BX Apeldoorn | Diamantstraat 8/219, 2200 Herentals |
+| Telefoon | +31 55 203 2293 | +32 14 18 74 47 |
+| E-mail | contact@brandpreventietechniek.nl | contact@brandpreventietechniek.be |
+| Registratie | KvK 72888180, btw NL859274846B01 | Ondernemingsnummer BE 1033.461.358 |
+| Werkgebied | heel Nederland en België | heel België |
+
+## Erkenningen en certificeringen
+
+- CCV REOB-erkend, deelgebied A1: onderhoud blusmiddelen
+- CIBV-gecertificeerd, nummer CIBV-0406
+- ISO 9001, ISO 14001, VCA, ES-TRIN
+- België: Apragaz-gecertificeerd; werkt volgens de Belgische normen (NBN)
+
+## Bestanden
+
+| Bestand | Inhoud |
+|---|---|
+| [`data/bedrijf.json`](data/bedrijf.json) | Bedrijfsgegevens NL en BE |
+| [`data/paginas-nl.json`](data/paginas-nl.json) | Diensten- en informatiepagina's met URL en samenvatting |
+| [`data/prijzen-nl.json`](data/prijzen-nl.json) | Tarieven uit de prijzenlijst (indicatief, excl. btw; de offerte is leidend) |
+| [`data/veelgestelde-vragen-nl.json`](data/veelgestelde-vragen-nl.json) | Veelgestelde vragen met antwoord en bron |
+
+## Volledige tekst voor AI-zoekmachines
+
+- https://brandpreventietechniek.nl/llms.txt en https://brandpreventietechniek.nl/llms-full.txt
+- https://brandpreventietechniek.be/llms.txt en https://brandpreventietechniek.be/llms-full.txt
+
+## Offerte
+
+- Nederland: https://brandpreventietechniek.nl/offerte-aanvragen/
+- België: https://brandpreventietechniek.be/offerte-aanvragen/
+
+_Laatst bijgewerkt: 30 november 2026._
