@@ -1,0 +1,410 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "AED controle en onderhoud",
+      "serviceType": "AED controle en onderhoud",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/aed-controle-keuring-onderhoud/"
+    },
+    {
+      "@type": "Service",
+      "name": "Automatische blussystemen",
+      "description": "Automatische blussystemen voor keuken, schakelkast, serverruimte, machines en voertuigen. Plaatsing en jaarlijks onderhoud in heel België. Prijs op offerte.",
+      "url": "https://brandpreventietechniek.be/automatische-blussystemen/",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek",
+        "url": "https://brandpreventietechniek.be/"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Blusdeken",
+      "serviceType": "Blusdeken",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/blusdeken/"
+    },
+    {
+      "@type": "Service",
+      "name": "Brandwerende afdichtingen",
+      "serviceType": "Brandwerende afdichtingen",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/brandwerende-afdichtingen/"
+    },
+    {
+      "@type": "Service",
+      "name": "Controle en keuring noodverlichting",
+      "serviceType": "Controle en keuring noodverlichting",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/controle-en-keuring-noodverlichting/"
+    },
+    {
+      "@type": "Service",
+      "name": "Controle EHBO-koffer",
+      "serviceType": "Controle EHBO-koffer",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/controleenkeuringehbokoffer/"
+    },
+    {
+      "@type": "Service",
+      "name": "Kennisbank",
+      "serviceType": "Kennisbank",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/kennisbank/"
+    },
+    {
+      "@type": "Service",
+      "name": "Onderhoud brandmeldinstallatie",
+      "serviceType": "Onderhoud brandmeldinstallatie",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/onderhoud-brandmeldinstallatie/"
+    },
+    {
+      "@type": "Service",
+      "name": "Onderhoud en keuring brandblusser",
+      "serviceType": "Onderhoud en keuring brandblusser",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandblusser/"
+    },
+    {
+      "@type": "Service",
+      "name": "Onderhoud en keuring brandslanghaspel",
+      "serviceType": "Onderhoud en keuring brandslanghaspel",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandslanghaspel/"
+    },
+    {
+      "@type": "Service",
+      "name": "Onderhoud mechanische ventilatie",
+      "serviceType": "Onderhoud mechanische ventilatie",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/onderhoud-mechanische-ventilatie/"
+    },
+    {
+      "@type": "Service",
+      "name": "Evacuatieplattegronden",
+      "serviceType": "Evacuatieplattegronden",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/ontruimingsplattegronden/"
+    },
+    {
+      "@type": "Service",
+      "name": "Preventietraining bedrijven",
+      "serviceType": "Preventietraining bedrijven",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/preventie-trainingen/"
+    },
+    {
+      "@type": "Service",
+      "name": "Staalbekleding brandpreventie",
+      "serviceType": "Staalbekleding brandpreventie",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/staalbekleding-brandpreventie/"
+    },
+    {
+      "@type": "Service",
+      "name": "Veiligheidsplan",
+      "serviceType": "Veiligheidsplan",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/veiligheidsplan/"
+    },
+    {
+      "@type": "Service",
+      "name": "Wet- en regelgeving",
+      "serviceType": "Wet- en regelgeving",
+      "areaServed": {
+        "@type": "Country",
+        "name": "België"
+      },
+      "provider": {
+        "@type": "LocalBusiness",
+        "priceRange": "€€",
+        "image": "https://brandpreventietechniek.be/wp-content/uploads/2026/10/brandblusser-onderhoud-op-locatie-brandpreventie-techniek.webp",
+        "name": "Brandpreventie Techniek B.V. België",
+        "telephone": "+3214187447",
+        "email": "contact@brandpreventietechniek.be",
+        "url": "https://brandpreventietechniek.be/",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Diamantstraat 8/219",
+          "postalCode": "2200",
+          "addressLocality": "Herentals",
+          "addressCountry": "BE"
+        }
+      },
+      "url": "https://brandpreventietechniek.be/wettelijke-verplichtingen/"
+    }
+  ]
+}

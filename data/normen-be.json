@@ -1,0 +1,624 @@
+{
+  "bron": "https://brandpreventietechniek.be",
+  "opgehaald": "2026-11-30",
+  "opmerking": "Normen en regelgeving zoals genoemd op de website; de toelichting is een letterlijke zin van de site.",
+  "normen": [
+    {
+      "norm": "NBN S 21-050",
+      "toelichting_van_de_site": "Onderhoud, uitgebreid onderhoud, installatie, inspectiekosten en levering van nieuwe BENOR-brandblussers conform NBN S21-050.",
+      "bron": "https://brandpreventietechniek.be/prijzenlijst/",
+      "paginas": [
+        {
+          "titel": "Prijslijst België — Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.be/prijzenlijst/"
+        },
+        {
+          "titel": "Onderhoud en keuring van brandblussers in België",
+          "url": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandblusser/"
+        },
+        {
+          "titel": "Welke norm geldt voor de keuring van draagbare brandblussers in België?",
+          "url": "https://brandpreventietechniek.be/welke-en-norm-geldt-voor-de-keuring-van-draagbare-brandblussers/"
+        },
+        {
+          "titel": "Wat zegt de Belgische welzijnswet over brandblussers op de werkvloer?",
+          "url": "https://brandpreventietechniek.be/wat-zegt-de-belgische-welzijnswet-over-brandblussers-op-de-werkvloer/"
+        },
+        {
+          "titel": "Wie mag brandblussers keuren in België?",
+          "url": "https://brandpreventietechniek.be/wie-mag-brandblussers-keuren-in-belgie/"
+        },
+        {
+          "titel": "Wat kost het keuren van een brandblusser in België?",
+          "url": "https://brandpreventietechniek.be/wat-kost-het-keuren-van-een-brandblusser-in-belgie/"
+        },
+        {
+          "titel": "Is een brandblusser verplicht in België?",
+          "url": "https://brandpreventietechniek.be/is-een-brandblusser-verplicht-in-belgie/"
+        },
+        {
+          "titel": "Wat wordt er gecontroleerd bij een brandblusserkeuring?",
+          "url": "https://brandpreventietechniek.be/wat-wordt-er-gecontroleerd-bij-een-brandblusserkeuring-in-belgie/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijf in België?",
+          "url": "https://brandpreventietechniek.be/welke-keuringen-zijn-verplicht-voor-een-bedrijf-in-belgie/"
+        },
+        {
+          "titel": "Veelgestelde vragen over brandbeveiliging",
+          "url": "https://brandpreventietechniek.be/faq/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        },
+        {
+          "titel": "Welke brandveiligheidsregels gelden voor een kmo in België?",
+          "url": "https://brandpreventietechniek.be/welke-brandveiligheidsregels-gelden-voor-een-kmo-in-belgie/"
+        },
+        {
+          "titel": "Werken bij Brandpreventie Techniek",
+          "url": "https://brandpreventietechniek.be/werkenbijbrandpreventietechniek/"
+        },
+        {
+          "titel": "Hoe gebruik je een brandblusser?",
+          "url": "https://brandpreventietechniek.be/hoe-gebruik-je-een-brandblusser/"
+        },
+        {
+          "titel": "Hoeveel brandblussers heb ik nodig in België?",
+          "url": "https://brandpreventietechniek.be/hoeveel-brandblussers-heb-ik-nodig-in-belgie/"
+        },
+        {
+          "titel": "Wat staat er in de ARAB-wetgeving over blusmiddelen?",
+          "url": "https://brandpreventietechniek.be/wat-staat-er-in-de-arab-wetgeving-over-blusmiddelen/"
+        },
+        {
+          "titel": "Welke brandblusser voor welke brand?",
+          "url": "https://brandpreventietechniek.be/welke-brandblusser-voor-welke-brand-belgie/"
+        },
+        {
+          "titel": "Wie is verantwoordelijk voor de brandveiligheid op het werk?",
+          "url": "https://brandpreventietechniek.be/wie-is-verantwoordelijk-voor-brandveiligheid-op-het-werk-in-belgie/"
+        },
+        {
+          "titel": "Uw totaalpartner in brandbeveiliging",
+          "url": "https://brandpreventietechniek.be/"
+        },
+        {
+          "titel": "Wettelijke verplichtingen brandpreventie in België",
+          "url": "https://brandpreventietechniek.be/wettelijke-verplichtingen/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 3",
+      "toelichting_van_de_site": "NBN EN 3 is de productnorm: die regelt hoe een brandblusser ontworpen en getest wordt, niet hoe hij periodiek gekeurd wordt.",
+      "bron": "https://brandpreventietechniek.be/welke-en-norm-geldt-voor-de-keuring-van-draagbare-brandblussers/",
+      "paginas": [
+        {
+          "titel": "Welke norm geldt voor de keuring van draagbare brandblussers in België?",
+          "url": "https://brandpreventietechniek.be/welke-en-norm-geldt-voor-de-keuring-van-draagbare-brandblussers/"
+        },
+        {
+          "titel": "Onderhoud en keuring van brandblussers in België",
+          "url": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandblusser/"
+        },
+        {
+          "titel": "Wat zegt de Belgische welzijnswet over brandblussers op de werkvloer?",
+          "url": "https://brandpreventietechniek.be/wat-zegt-de-belgische-welzijnswet-over-brandblussers-op-de-werkvloer/"
+        },
+        {
+          "titel": "Is een brandblusser verplicht in België?",
+          "url": "https://brandpreventietechniek.be/is-een-brandblusser-verplicht-in-belgie/"
+        },
+        {
+          "titel": "Hoe vaak moet een brandslanghaspel wettelijk gekeurd worden in België?",
+          "url": "https://brandpreventietechniek.be/hoe-vaak-moet-een-brandslanghaspel-wettelijk-gekeurd-worden-in-belgie/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        },
+        {
+          "titel": "Wat staat er in de ARAB-wetgeving over blusmiddelen?",
+          "url": "https://brandpreventietechniek.be/wat-staat-er-in-de-arab-wetgeving-over-blusmiddelen/"
+        },
+        {
+          "titel": "Welke brandblusser voor welke brand?",
+          "url": "https://brandpreventietechniek.be/welke-brandblusser-voor-welke-brand-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 50172",
+      "toelichting_van_de_site": "Maandelijkse functietest, jaarlijkse autonomietest en een sluitend logboek volgens NBN EN 50172 en NBN EN 1838.",
+      "bron": "https://brandpreventietechniek.be/controle-en-keuring-noodverlichting/",
+      "paginas": [
+        {
+          "titel": "Controle en keuring van noodverlichting",
+          "url": "https://brandpreventietechniek.be/controle-en-keuring-noodverlichting/"
+        },
+        {
+          "titel": "Is noodverlichting verplicht in België?",
+          "url": "https://brandpreventietechniek.be/is-noodverlichting-verplicht-in-belgie/"
+        },
+        {
+          "titel": "Veelgestelde vragen over brandbeveiliging",
+          "url": "https://brandpreventietechniek.be/faq/"
+        },
+        {
+          "titel": "Wat kost noodverlichting in België?",
+          "url": "https://brandpreventietechniek.be/wat-kost-noodverlichting-in-belgie/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijf in België?",
+          "url": "https://brandpreventietechniek.be/welke-keuringen-zijn-verplicht-voor-een-bedrijf-in-belgie/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        },
+        {
+          "titel": "Werken bij Brandpreventie Techniek",
+          "url": "https://brandpreventietechniek.be/werkenbijbrandpreventietechniek/"
+        },
+        {
+          "titel": "Wettelijke verplichtingen brandpreventie in België",
+          "url": "https://brandpreventietechniek.be/wettelijke-verplichtingen/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 671-3",
+      "toelichting_van_de_site": "Jaarlijkse controle volgens NBN EN 671-3 en om de vijf jaar een druktest van de slang.",
+      "bron": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandslanghaspel/",
+      "paginas": [
+        {
+          "titel": "Onderhoud en keuring van brandslanghaspels",
+          "url": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandslanghaspel/"
+        },
+        {
+          "titel": "Veelgestelde vragen over brandbeveiliging",
+          "url": "https://brandpreventietechniek.be/faq/"
+        },
+        {
+          "titel": "Is een brandhaspel verplicht in België?",
+          "url": "https://brandpreventietechniek.be/is-een-brandhaspel-verplicht-in-belgie/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijf in België?",
+          "url": "https://brandpreventietechniek.be/welke-keuringen-zijn-verplicht-voor-een-bedrijf-in-belgie/"
+        },
+        {
+          "titel": "Werken bij Brandpreventie Techniek",
+          "url": "https://brandpreventietechniek.be/werkenbijbrandpreventietechniek/"
+        },
+        {
+          "titel": "Wat kost het keuren van een brandblusser in België?",
+          "url": "https://brandpreventietechniek.be/wat-kost-het-keuren-van-een-brandblusser-in-belgie/"
+        },
+        {
+          "titel": "Wettelijke verplichtingen brandpreventie in België",
+          "url": "https://brandpreventietechniek.be/wettelijke-verplichtingen/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 1838",
+      "toelichting_van_de_site": "Maandelijkse functietest, jaarlijkse autonomietest en een sluitend logboek volgens NBN EN 50172 en NBN EN 1838.",
+      "bron": "https://brandpreventietechniek.be/controle-en-keuring-noodverlichting/",
+      "paginas": [
+        {
+          "titel": "Controle en keuring van noodverlichting",
+          "url": "https://brandpreventietechniek.be/controle-en-keuring-noodverlichting/"
+        },
+        {
+          "titel": "Is noodverlichting verplicht in België?",
+          "url": "https://brandpreventietechniek.be/is-noodverlichting-verplicht-in-belgie/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        },
+        {
+          "titel": "Wat kost noodverlichting in België?",
+          "url": "https://brandpreventietechniek.be/wat-kost-noodverlichting-in-belgie/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijf in België?",
+          "url": "https://brandpreventietechniek.be/welke-keuringen-zijn-verplicht-voor-een-bedrijf-in-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 13381",
+      "toelichting_van_de_site": "Wij beschermen staalconstructies brandwerend tot R30, R60, R90 of R120 met platen, intumescerende coating of spuitmortel, beoordeeld volgens NBN EN 13381.",
+      "bron": "https://brandpreventietechniek.be/staalbekleding-brandpreventie/",
+      "paginas": [
+        {
+          "titel": "Brandwerende bescherming van staalconstructies",
+          "url": "https://brandpreventietechniek.be/staalbekleding-brandpreventie/"
+        },
+        {
+          "titel": "Veelgestelde vragen over brandbeveiliging",
+          "url": "https://brandpreventietechniek.be/faq/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 13501-2",
+      "toelichting_van_de_site": "Bronnen: KB Basisnormen (7 juli 1994); NBN EN 1366-3; NBN EN 13501-2.",
+      "bron": "https://brandpreventietechniek.be/brandwerende-afdichtingen/",
+      "paginas": [
+        {
+          "titel": "Brandwerende afdichtingen van doorvoeringen",
+          "url": "https://brandpreventietechniek.be/brandwerende-afdichtingen/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        },
+        {
+          "titel": "Brandwerende bescherming van staalconstructies",
+          "url": "https://brandpreventietechniek.be/staalbekleding-brandpreventie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 1366-3",
+      "toelichting_van_de_site": "Bronnen: KB Basisnormen (7 juli 1994); NBN EN 1366-3; NBN EN 13501-2.",
+      "bron": "https://brandpreventietechniek.be/brandwerende-afdichtingen/",
+      "paginas": [
+        {
+          "titel": "Brandwerende afdichtingen van doorvoeringen",
+          "url": "https://brandpreventietechniek.be/brandwerende-afdichtingen/"
+        },
+        {
+          "titel": "Veelgestelde vragen over brandbeveiliging",
+          "url": "https://brandpreventietechniek.be/faq/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN S 21-100-1",
+      "toelichting_van_de_site": "Volgens de Belgische norm NBN S 21-100-1 laat u uw installatie jaarlijks onderhouden.",
+      "bron": "https://brandpreventietechniek.be/onderhoud-brandmeldinstallatie/",
+      "paginas": [
+        {
+          "titel": "Onderhoud van uw brandmeldinstallatie in België",
+          "url": "https://brandpreventietechniek.be/onderhoud-brandmeldinstallatie/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        },
+        {
+          "titel": "Wettelijke verplichtingen brandpreventie in België",
+          "url": "https://brandpreventietechniek.be/wettelijke-verplichtingen/"
+        }
+      ]
+    },
+    {
+      "norm": "AREI",
+      "toelichting_van_de_site": "De meest voorkomende: brandblussers jaarlijks volgens NBN S 21-050, brandslanghaspels volgens NBN EN 671-3, noodverlichting volgens NBN EN 50172, de elektrische installatie volgens het AREI, en EHBO-koffers.",
+      "bron": "https://brandpreventietechniek.be/welke-keuringen-zijn-verplicht-voor-een-bedrijf-in-belgie/",
+      "paginas": [
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijf in België?",
+          "url": "https://brandpreventietechniek.be/welke-keuringen-zijn-verplicht-voor-een-bedrijf-in-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "EN 1869",
+      "toelichting_van_de_site": "Een blusdeken volgens EN 1869 is geschikt voor vetbranden en kleine beginnende branden.",
+      "bron": "https://brandpreventietechniek.be/blusdeken/",
+      "paginas": [
+        {
+          "titel": "Blusdeken: controle en vervanging",
+          "url": "https://brandpreventietechniek.be/blusdeken/"
+        },
+        {
+          "titel": "Veelgestelde vragen over brandbeveiliging",
+          "url": "https://brandpreventietechniek.be/faq/"
+        }
+      ]
+    },
+    {
+      "norm": "EN 671-3",
+      "toelichting_van_de_site": "Die verplichting vloeit voort uit de Europese norm EN 671-3, die in België van kracht is en beschrijft hoe periodiek onderhoud en keuring van vaste brandblusinstallaties met water moet verlopen.",
+      "bron": "https://brandpreventietechniek.be/hoe-vaak-moet-een-brandslanghaspel-wettelijk-gekeurd-worden-in-belgie/",
+      "paginas": [
+        {
+          "titel": "Hoe vaak moet een brandslanghaspel wettelijk gekeurd worden in België?",
+          "url": "https://brandpreventietechniek.be/hoe-vaak-moet-een-brandslanghaspel-wettelijk-gekeurd-worden-in-belgie/"
+        },
+        {
+          "titel": "Onderhoud en keuring van brandslanghaspels",
+          "url": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandslanghaspel/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 1869",
+      "toelichting_van_de_site": "Bronnen: NBN EN 1869; Codex over het welzijn op het werk, Boek III Titel 3.",
+      "bron": "https://brandpreventietechniek.be/blusdeken/",
+      "paginas": [
+        {
+          "titel": "Blusdeken: controle en vervanging",
+          "url": "https://brandpreventietechniek.be/blusdeken/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 671-1",
+      "toelichting_van_de_site": "De haspels zelf voldoen aan NBN EN 671-1.",
+      "bron": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandslanghaspel/",
+      "paginas": [
+        {
+          "titel": "Onderhoud en keuring van brandslanghaspels",
+          "url": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandslanghaspel/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN S 21-100-2",
+      "toelichting_van_de_site": "In België gelden de Belgische normen NBN S 21-100-1 en NBN S 21-100-2.",
+      "bron": "https://brandpreventietechniek.be/onderhoud-brandmeldinstallatie/",
+      "paginas": [
+        {
+          "titel": "Onderhoud van uw brandmeldinstallatie in België",
+          "url": "https://brandpreventietechniek.be/onderhoud-brandmeldinstallatie/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "EN 671-1",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Prijslijst België — Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.be/prijzenlijst/"
+        }
+      ]
+    },
+    {
+      "norm": "EN 694",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Prijslijst België — Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.be/prijzenlijst/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN 671-3",
+      "toelichting_van_de_site": "Onderhoud, beproeving, inspectiekosten en levering van brandslanghaspels conform NBN 671-3.",
+      "bron": "https://brandpreventietechniek.be/prijzenlijst/",
+      "paginas": [
+        {
+          "titel": "Prijslijst België — Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.be/prijzenlijst/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN 713",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Wat zegt de wetgeving over branddeuren in België?",
+          "url": "https://brandpreventietechniek.be/wat-zegt-de-wetgeving-over-branddeuren-in-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN 713.020",
+      "toelichting_van_de_site": "De brandweerstand wordt bepaald volgens de norm NBN 713.020.",
+      "bron": "https://brandpreventietechniek.be/wat-zegt-de-wetgeving-over-branddeuren-in-belgie/",
+      "paginas": [
+        {
+          "titel": "Wat zegt de wetgeving over branddeuren in België?",
+          "url": "https://brandpreventietechniek.be/wat-zegt-de-wetgeving-over-branddeuren-in-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 13501-3",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 1363",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 1364",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 1365",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 1366-2",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 14604",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 15650",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 15780",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 1634-1",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 54",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 60598-2",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Controle en keuring van noodverlichting",
+          "url": "https://brandpreventietechniek.be/controle-en-keuring-noodverlichting/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 60598-2-22",
+      "toelichting_van_de_site": "Het KB van 12 juli 2012 maakt NBN EN 1838, NBN EN 60598-2-22 en NBN EN 50172 verplicht voor nieuwe gebouwen.",
+      "bron": "https://brandpreventietechniek.be/controle-en-keuring-noodverlichting/",
+      "paginas": [
+        {
+          "titel": "Controle en keuring van noodverlichting",
+          "url": "https://brandpreventietechniek.be/controle-en-keuring-noodverlichting/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN EN 62353",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        }
+      ]
+    },
+    {
+      "norm": "NBN S 21-100",
+      "toelichting_van_de_site": "Onderhoud van uw brandmeldinstallatie in België: dat regelt Brandpreventie Techniek op locatie, volgens NBN S 21-100.",
+      "bron": "https://brandpreventietechniek.be/onderhoud-brandmeldinstallatie/",
+      "paginas": [
+        {
+          "titel": "Onderhoud van uw brandmeldinstallatie in België",
+          "url": "https://brandpreventietechniek.be/onderhoud-brandmeldinstallatie/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN-ISO 7010",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Prijslijst België — Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.be/prijzenlijst/"
+        }
+      ]
+    }
+  ]
+}

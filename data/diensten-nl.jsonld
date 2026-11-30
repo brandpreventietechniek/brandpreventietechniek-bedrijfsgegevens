@@ -1,0 +1,871 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "name": "Brandveiligheidsadvies & begeleiding — veilige, conforme en toekomstbestendige gebouwen",
+      "serviceType": "Advies en begeleiding",
+      "description": "Brandpreventie Techniek ondersteunt verhuurders, bedrijven en instellingen bij het realiseren van veilige, conforme en toekomstbestendige gebouwen. Wij combineren technisch inzicht met actuele wet- en regelgeving om brandveiligheid aantoonbaar te borgen.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/advies-begeleiding/"
+    },
+    {
+      "@type": "Service",
+      "name": "AED laten controleren en onderhouden",
+      "serviceType": "AED controle",
+      "description": "Brandpreventie Techniek controleert en onderhoudt uw AED, zodat deze bij een reanimatie altijd direct en betrouwbaar werkt. Onze gediplomeerde specialisten testen batterij, elektroden en energieafgifte, en leveren een duidelijke rapportage als bewijs.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/aed-controle-keuring-onderhoud/"
+    },
+    {
+      "@type": "Service",
+      "name": "Arbeidsmiddelen laten keuren, Arbo-conform",
+      "serviceType": "Arbeidsmiddelen keuren",
+      "description": "Brandpreventie Techniek keurt uw elektrisch handgereedschap conform NEN 3140 en uw ladders, trappen en rolsteigers conform NEN 2484. Onze monteurs komen op locatie, zodat u met een geldige keuring aantoonbaar aan het Arbobesluit voldoet.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/arbeidsmiddelen-keuren/"
+    },
+    {
+      "@type": "Service",
+      "name": "Automatische blussystemen",
+      "description": "Automatische blussystemen voor keuken, schakelkast, serverruimte, machines en voertuigen. Plaatsing en jaarlijks onderhoud in heel Nederland. Prijs op offerte.",
+      "url": "https://brandpreventietechniek.nl/automatische-blussystemen/",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek",
+        "url": "https://brandpreventietechniek.nl/"
+      },
+      "areaServed": {
+        "@type": "Country",
+        "name": "Nederland"
+      }
+    },
+    {
+      "@type": "Service",
+      "name": "Beheerderstaken BMI uitbesteden aan een specialist",
+      "serviceType": "Beheerderstaken brandmeldinstallatie",
+      "description": "Brandpreventie Techniek neemt de wettelijk verplichte beheerderstaken van uw brandmeldinstallatie (BMI) over, conform NEN 2654-1. Wij verzorgen de maandelijkse controles, het logboekbeheer en de opvolging van storingen, zodat u dit niet zelf hoeft te doen.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/beheerderstaken-brandmeldinstallatie/"
+    },
+    {
+      "@type": "Service",
+      "name": "BHV basiscursus",
+      "serviceType": "BHV basiscursus",
+      "description": "",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/bhv-basiscursus/"
+    },
+    {
+      "@type": "Service",
+      "name": "Brandblusser laten keuren en onderhouden",
+      "serviceType": "Brandblusser keuring",
+      "description": "Brandpreventie Techniek keurt en onderhoudt draagbare blustoestellen conform NEN 2559. Onze gediplomeerde monteurs controleren, verzegelen en rapporteren, zodat uw brandblussers aantoonbaar inzetbaar zijn.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/brandblusser-onderhoud-keuring/"
+    },
+    {
+      "@type": "Service",
+      "name": "Branddeuren laten inspecteren, onderhouden en repareren",
+      "serviceType": "Branddeuren",
+      "description": "Brandpreventie Techniek inspecteert en onderhoudt branddeuren, inclusief het zelfsluitende mechanisme, conform de eisen uit het Besluit bouwwerken leefomgeving en NEN-EN 1634-1. Zo blijft de brandscheiding intact op het moment dat het telt.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/branddeuren/"
+    },
+    {
+      "@type": "Service",
+      "name": "Brandkleppen laten keuren, testen en onderhouden",
+      "serviceType": "Brandkleppen",
+      "description": "Brandpreventie Techniek inspecteert, test en onderhoudt brandkleppen in ventilatiesystemen, conform NEN-EN 15650 en NEN 6053. Zo blijft de rookdichte en brandwerende scheiding tussen brandcompartimenten aantoonbaar in orde.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/brandkleppen/"
+    },
+    {
+      "@type": "Service",
+      "name": "Brandmeldinstallatie basis",
+      "serviceType": "Brandmeldinstallatie basis",
+      "description": "Brandpreventie Techniek levert FireAngel rookmelders en verzorgt de professionele installatie, realtime monitoring en het onderhoud, voor optimale bescherming van uw woning of bedrijf.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/brandmelder-installatie-en-service/"
+    },
+    {
+      "@type": "Service",
+      "name": "Brandmeldinstallatie laten certificeren",
+      "serviceType": "Brandmeldinstallatie certificering",
+      "description": "Brandpreventie Techniek certificeert uw brandmeldinstallatie (BMI) conform het CCV-inspectieschema. Bij goedkeuring ontvangt u een inspectierapport en een certificaat dat geldig is voor 1 tot 3 jaar, geaccepteerd door gemeente, brandweer en verzekeraar.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/brandmeldinstallatie-certificering/"
+    },
+    {
+      "@type": "Service",
+      "name": "Brandslanghaspel laten keuren en onderhouden",
+      "serviceType": "Brandslanghaspel keuring",
+      "description": "Brandpreventie Techniek keurt en onderhoudt brandslanghaspels conform NEN-EN 671-3. Naast de jaarlijkse keuring voeren wij ook de vereiste vijfjaarlijkse waterdruktest uit, zodat uw haspel aantoonbaar inzetbaar is.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/brandslanghaspel-onderhoud-keuring/"
+    },
+    {
+      "@type": "Service",
+      "name": "Brandwacht huren — rijksgediplomeerde brandwachten in heel Nederland",
+      "serviceType": "Brandwacht service",
+      "description": "Professionele en rijksgediplomeerde brandwachten voor optimale brandveiligheid. 24/7 inzetbaar in heel Nederland — snel, deskundig en volledig conform wet- en regelgeving.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/brandwacht-huren/"
+    },
+    {
+      "@type": "Service",
+      "name": "Brandwerende afdichtingen laten aanbrengen en controleren",
+      "serviceType": "Brandwerende doorvoeren",
+      "description": "Brandwerende afdichtingen houden brand en rook binnen het brandcompartiment waar ze ontstaan. Brandpreventie Techniek dicht openingen rond kabels, leidingen en kanalen in brandwerende wanden en vloeren af met geteste, CE-gecertificeerde materialen, afgestemd op de vereiste WBDBO (NEN 6068).",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/brandwerende-doorvoeren/"
+    },
+    {
+      "@type": "Service",
+      "name": "Ontruimingsalarminstallatie laten certificeren",
+      "serviceType": "Certificering ontruimingsinstallatie",
+      "description": "Brandpreventie Techniek certificeert uw ontruimingsalarminstallatie (OAI) conform het CCV-inspectieschema. Na goedkeuring ontvangt u een inspectierapport en, zonder gebreken, een certificaat dat geldig is voor 1 tot 3 jaar.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/certificering-ontruimingsinstallatie/"
+    },
+    {
+      "@type": "Service",
+      "name": "Noodverlichting laten controleren en onderhouden",
+      "serviceType": "Noodverlichting keuring",
+      "description": "Brandpreventie Techniek controleert en onderhoudt noodverlichting volgens NEN-EN 50172 en NEN-EN 1838, zodat vluchtwegen en nooduitgangen bij een stroomstoring of calamiteit altijd zichtbaar en veilig begaanbaar blijven.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/controle-en-keuring-noodverlichting/"
+    },
+    {
+      "@type": "Service",
+      "name": "EHBO- en BHV-koffer laten controleren en bijvullen",
+      "serviceType": "EHBO- & BHV-koffer",
+      "description": "Brandpreventie Techniek controleert, keurt en vult uw EHBO- en verbandtrommels aan, zodat deze compleet, actueel en direct inzetbaar zijn. Wij controleren op houdbaarheid, volledigheid en juiste bevestiging.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/controleenkeuringehbokoffer/"
+    },
+    {
+      "@type": "Service",
+      "name": "Droge blusleiding aanleggen bij nieuwbouw en renovatie",
+      "serviceType": "Droge blusleiding aanleggen",
+      "description": "Brandpreventie Techniek ontwerpt en installeert droge blusleidingen voor hoogbouw, kantoren, parkeergarages en andere gebouwen waar dit conform het Bbl en NEN 1594 vereist of gewenst is. Van eerste advies tot oplevering met certificaat.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/droge-blusleiding-aanleggen/"
+    },
+    {
+      "@type": "Service",
+      "name": "Droge blusleiding afpersen volgens NEN 1594",
+      "serviceType": "Droge blusleiding afpersen",
+      "description": "Brandpreventie Techniek test uw droge blusleiding onder druk op dichtheid en betrouwbaarheid, conform NEN 1594. Zo weet u zeker dat de installatie het doet op het moment dat de brandweer erop moet kunnen rekenen.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/droge-blusleiding-afpersen/"
+    },
+    {
+      "@type": "Service",
+      "name": "Periodiek onderhoud van uw droge blusleiding",
+      "serviceType": "Droge blusleiding onderhoud",
+      "description": "Brandpreventie Techniek voert het periodieke onderhoud van droge blusleidingen uit conform NEN 1594, zodat de installatie inzetbaar blijft op het moment dat de brandweer erop rekent.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/droge-blusleiding-onderhoud/"
+    },
+    {
+      "@type": "Service",
+      "name": "Droge blusleiding laten onderhouden, afpersen, repareren of aanleggen",
+      "serviceType": "Droge blusleiding",
+      "description": "Brandpreventie Techniek ondersteunt gebouweigenaren, beheerders, VvE’s, aannemers en organisaties met complete dienstverlening voor droge blusleidingen. Van inspectie en onderhoud tot afpersen, herstel, aanleg en advies.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/droge-blusleiding/"
+    },
+    {
+      "@type": "Service",
+      "name": "Evacuatieplan laten opstellen — een veilige, effectieve ontruiming conform NEN 8112",
+      "serviceType": "Evacuatieplan",
+      "description": "Bij Brandpreventie Techniek zorgen wij voor professionele evacuatieplannen die voldoen aan alle wet- en regelgeving én aan de relevante NEN-normen. Zo bent u verzekerd van een veilige en effectieve ontruimingsprocedure.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/evacuatieplan/"
+    },
+    {
+      "@type": "Service",
+      "name": "Gebruiksmelding brandveilig gebruik — snel, deskundig en conform het Bbl",
+      "serviceType": "Gebruiksmelding brandveilig gebruik",
+      "description": "In veel situaties is een gebruiksmelding brandveilig gebruik wettelijk verplicht. Wij verzorgen deze melding volledig, correct en tijdig en combineren diepgaande kennis van wet- en regelgeving met praktische ervaring, zodat u zonder vertraging voldoet aan alle eisen.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/gebruiksmelding-brandveilig-gebruik/"
+    },
+    {
+      "@type": "Service",
+      "name": "Hoge druk droge blusleidingen (HDDBL)",
+      "serviceType": "Hoge druk droge blusleiding (HDDBL)",
+      "description": "Naast standaard droge blusleidingen levert Brandpreventie Techniek ook hogedruksystemen: dunnere leidingen die onder hogere druk werken en onder druk gekoppeld kunnen worden. Ideaal voor gebouwen waar snelheid, gewicht en waterschade extra zwaar wegen.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/hoge-druk-droge-blusleiding-hddbl/"
+    },
+    {
+      "@type": "Service",
+      "name": "NEN 1010 keuring voor nieuwe elektrische installaties",
+      "serviceType": "NEN 1010 keuring",
+      "description": "Brandpreventie Techniek keurt nieuwe en aangepaste elektrische installaties conform NEN 1010, zodat u bij oplevering aantoonbaar een veilige en genormeerde installatie heeft. Inclusief documentencontrole, visuele inspectie, metingen en rapportage.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/nen-1010-keuring/"
+    },
+    {
+      "@type": "Service",
+      "name": "NEN 3140 keuring van bestaande elektrische installaties",
+      "serviceType": "NEN 3140 keuring",
+      "description": "Brandpreventie Techniek keurt bestaande elektrische installaties en arbeidsmiddelen periodiek conform NEN 3140. Zo weet u zeker dat uw installatie nog aan de actuele veiligheidseisen voldoet en voldoet u aantoonbaar aan de Arbowet.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/nen-3140-keuring/"
+    },
+    {
+      "@type": "Service",
+      "name": "Noodplan laten opstellen — alle noodprocedures helder en praktijkgericht",
+      "serviceType": "Noodplan",
+      "description": "Brandpreventie Techniek stelt heldere en praktijkgerichte noodplannen op, zodat uw organisatie in elke noodsituatie adequaat kan handelen.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/noodplan/"
+    },
+    {
+      "@type": "Service",
+      "name": "Brandmeldinstallatie laten onderhouden",
+      "serviceType": "Onderhoud brandmeldinstallatie",
+      "description": "Brandpreventie Techniek onderhoudt uw brandmeldinstallatie (BMI) jaarlijks conform NEN 2654-1. Wij controleren het logboek samen met de beheerder, testen de stuurfuncties en zorgen dat uw installatie aantoonbaar blijft functioneren.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/onderhoud-brandmeldinstallatie/"
+    },
+    {
+      "@type": "Service",
+      "name": "Onderhoud mechanische ventilatie & kanaalreiniging in heel Nederland",
+      "serviceType": "Onderhoud mechanische ventilatie",
+      "description": "Zorg voor frisse lucht en een gezond binnenklimaat. Brandpreventie Techniek reinigt en onderhoudt ventilatieboxen, ventilatiekanalen en WTW-units professioneel en meetbaar — inclusief het reinigen van ventielen, inregelen, een meetrapport en voor- en nafoto’s. Vraag vandaag nog een vrijblijvende offerte aan.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/onderhoud-mechanische-ventilatie/"
+    },
+    {
+      "@type": "Service",
+      "name": "Ontruimingsplattegronden laten maken — duidelijk, professioneel en NEN-conform",
+      "serviceType": "Ontruimingsplattegronden",
+      "description": "Ontruimingsplattegronden laten maken is essentieel voor veiligheid en in veel situaties verplicht. Wij leveren duidelijke, professionele plattegronden met vluchtroutes, verzamelplaatsen en locaties van EHBO- en brandblusmiddelen.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/ontruimingsplattegronden/"
+    },
+    {
+      "@type": "Service",
+      "name": "Passieve brandveiligheid: bouwkundige bescherming tegen brand en rook",
+      "serviceType": "Passieve brandveiligheid",
+      "description": "Passieve brandveiligheid houdt brand en rook binnen een brandcompartiment, zonder dat er iets hoeft te schakelen of te activeren. Brandpreventie Techniek levert en onderhoudt de bouwkundige onderdelen die dit mogelijk maken: van brandkleppen en branddeuren tot brandwerende doorvoeren, afdichtingen en staalbekleding.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/passieve-brandveiligheid/"
+    },
+    {
+      "@type": "Service",
+      "name": "RI&E laten opstellen door Brandpreventie Techniek",
+      "serviceType": "RI&E",
+      "description": "",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/rie-laten-opstellen-door-brandpreventie-techniek/"
+    },
+    {
+      "@type": "Service",
+      "name": "Scope 10 keuring: brandveiligheid elektrisch materieel",
+      "serviceType": "Scope 10 keuring",
+      "description": "Brandpreventie Techniek voert SCIOS Scope 10 keuringen uit conform NTA 8220, gericht op het brandrisico van elektrische installaties, apparatuur, machines en kabels. Zo weet u aantoonbaar of uw elektrisch materieel brandveilig is.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/scope-10-keuring/"
+    },
+    {
+      "@type": "Service",
+      "name": "Scope 12 keuring voor zonnestroominstallaties",
+      "serviceType": "Scope 12 keuring",
+      "description": "Brandpreventie Techniek keurt zonnestroominstallaties conform SCIOS Scope 12, van zonnepanelen en meterkast tot omvormers en optimizers. Zo weet u zeker dat uw PV-installatie veilig is geïnstalleerd en zonder verhoogd brandrisico functioneert.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/scope-12-keuring/"
+    },
+    {
+      "@type": "Service",
+      "name": "Scope 8 keuring: arbeidsveiligheid elektrische installaties",
+      "serviceType": "Scope 8 keuring",
+      "description": "Brandpreventie Techniek voert SCIOS Scope 8 keuringen uit op bestaande elektrische installaties, gebaseerd op NEN 3140. Deze keuring richt zich op de veiligheid van iedereen die met of bij de installatie werkt.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/scope-8-keuring/"
+    },
+    {
+      "@type": "Service",
+      "name": "Brandwerende bescherming van stalen constructies",
+      "serviceType": "Staalbekleding",
+      "description": "Onbeschermd staal verliest bij brand snel zijn sterkte. Brandpreventie Techniek beschermt stalen constructies met brandwerende bekleding of spuitpleister, conform EN 13501-2 en het Besluit bouwwerken leefomgeving, zodat de constructie voldoende lang blijft staan.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/staalbekleding/"
+    },
+    {
+      "@type": "Service",
+      "name": "E-learning trainingen & cursussen voor brandveiligheid, veiligheid & arbo",
+      "serviceType": "BPT Academy cursus & training",
+      "description": "Een volledig e-learning aanbod met onder andere BHV, EHBO, BLS & AED, VCA en preventiemedewerker. Sommige opleidingen zijn trainingen, andere sluit u af met een rechtsgeldig theoriecertificaat. Flexibel te volgen, individueel of als groep op locatie in Apeldoorn.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/trainingencursus/"
+    },
+    {
+      "@type": "Service",
+      "name": "Veiligheidsplan laten opstellen — integraal veiligheidsbeleid voor uw organisatie",
+      "serviceType": "Veiligheidsplan",
+      "description": "Brandpreventie Techniek ondersteunt organisaties met het opstellen van een compleet veiligheidsplan dat alle risico's en maatregelen in kaart brengt en voldoet aan wet- en regelgeving.",
+      "provider": {
+        "@type": "Organization",
+        "name": "Brandpreventie Techniek B.V.",
+        "url": "https://brandpreventietechniek.nl/",
+        "telephone": "+31 55 203 2293"
+      },
+      "areaServed": [
+        {
+          "@type": "Country",
+          "name": "Nederland"
+        },
+        {
+          "@type": "Country",
+          "name": "België"
+        }
+      ],
+      "url": "https://brandpreventietechniek.nl/veiligheidsplan/"
+    }
+  ]
+}

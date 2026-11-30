@@ -1,0 +1,1660 @@
+{
+  "bron": "https://brandpreventietechniek.nl",
+  "opgehaald": "2026-11-30",
+  "opmerking": "Normen en regelgeving zoals genoemd op de website; de toelichting is een letterlijke zin van de site.",
+  "normen": [
+    {
+      "norm": "Bbl",
+      "toelichting_van_de_site": "Onze tekenaars maken professionele plattegronden, volledig conform het Bbl.",
+      "bron": "https://brandpreventietechniek.nl/gebruiksmelding-brandveilig-gebruik/",
+      "paginas": [
+        {
+          "titel": "Gebruiksmelding brandveilig gebruik — snel, deskundig en conform het Bbl",
+          "url": "https://brandpreventietechniek.nl/gebruiksmelding-brandveilig-gebruik/"
+        },
+        {
+          "titel": "Brandveiligheidsadvies & begeleiding — veilige, conforme en toekomstbestendige gebouwen",
+          "url": "https://brandpreventietechniek.nl/advies-begeleiding/"
+        },
+        {
+          "titel": "Wat is een brandcompartiment en waarom is de indeling wettelijk verplicht?",
+          "url": "https://brandpreventietechniek.nl/wat-is-een-brandcompartiment-en-waarom-is-de-indeling-wettelijk-verplicht/"
+        },
+        {
+          "titel": "Wettelijke verplichtingen blusmiddelen",
+          "url": "https://brandpreventietechniek.nl/wettelijke-verplichtingen/"
+        },
+        {
+          "titel": "Noodverlichting laten controleren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/controle-en-keuring-noodverlichting/"
+        },
+        {
+          "titel": "Brandblusser laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandblusser-onderhoud-keuring/"
+        },
+        {
+          "titel": "Brandslanghaspel laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandslanghaspel-onderhoud-keuring/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Veiligheidsplan laten opstellen — integraal veiligheidsbeleid voor uw organisatie",
+          "url": "https://brandpreventietechniek.nl/veiligheidsplan/"
+        },
+        {
+          "titel": "Wat is het verschil tussen een brandwerende en een rookwerende afdichting bij doorvoeren?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-een-brandwerende-en-een-rookwerende-afdichting-bij-do/"
+        },
+        {
+          "titel": "Wat is NEN 2535 en voor welke gebouwen geldt deze norm?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-2535-en-voor-welke-gebouwen-geldt-deze-norm/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/welke-keuringen-zijn-verplicht-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Branddeuren laten inspecteren, onderhouden en repareren",
+          "url": "https://brandpreventietechniek.nl/branddeuren/"
+        },
+        {
+          "titel": "Mag een nooduitgang op slot?",
+          "url": "https://brandpreventietechniek.nl/mag-een-nooduitgang-op-slot/"
+        },
+        {
+          "titel": "Wat doet een brandveiligheidsadviseur en wat kost het?",
+          "url": "https://brandpreventietechniek.nl/wat-doet-een-brandveiligheidsadviseur-en-wat-kost-het/"
+        },
+        {
+          "titel": "Wat is NEN 2559 en wat betekent deze norm voor uw brandblusser?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-2559-en-wat-betekent-deze-norm-voor-uw-brandblusser/"
+        },
+        {
+          "titel": "Beheerderstaken BMI uitbesteden aan een specialist",
+          "url": "https://brandpreventietechniek.nl/beheerderstaken-brandmeldinstallatie/"
+        },
+        {
+          "titel": "Brandkleppen laten keuren, testen en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandkleppen/"
+        },
+        {
+          "titel": "Droge blusleiding aanleggen bij nieuwbouw en renovatie",
+          "url": "https://brandpreventietechniek.nl/droge-blusleiding-aanleggen/"
+        },
+        {
+          "titel": "Droge blusleiding afpersen volgens NEN 1594",
+          "url": "https://brandpreventietechniek.nl/droge-blusleiding-afpersen/"
+        },
+        {
+          "titel": "Hoe vaak moet een brandblusser gekeurd worden?",
+          "url": "https://brandpreventietechniek.nl/hoe-vaak-moet-een-brandblusser-gekeurd-worden/"
+        },
+        {
+          "titel": "Passieve brandveiligheid: bouwkundige bescherming tegen brand en rook",
+          "url": "https://brandpreventietechniek.nl/passieve-brandveiligheid/"
+        },
+        {
+          "titel": "Brandbescherming van Stalen Constructies",
+          "url": "https://brandpreventietechniek.nl/staalbekleding-brandpreventie/"
+        },
+        {
+          "titel": "Brandwerende bescherming van stalen constructies",
+          "url": "https://brandpreventietechniek.nl/staalbekleding/"
+        },
+        {
+          "titel": "Wanneer is een BMI-certificaat verplicht?",
+          "url": "https://brandpreventietechniek.nl/wanneer-is-een-bmi-certificaat-verplicht/"
+        },
+        {
+          "titel": "Wat is een brandwerende doorvoer en wanneer bent u verplicht er een te plaatsen?",
+          "url": "https://brandpreventietechniek.nl/wat-is-een-brandwerende-doorvoer-en-wanneer-bent-u-verplicht-er-een-te-plaatsen/"
+        },
+        {
+          "titel": "Wat is het verschil tussen een brandmeldinstallatie en een ontruimingsinstallatie?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-een-brandmeldinstallatie-en-een-ontruimingsinstallati/"
+        },
+        {
+          "titel": "Direct hulp bij brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/direct-hulp/"
+        },
+        {
+          "titel": "Hoe monteer ik een brandslang?",
+          "url": "https://brandpreventietechniek.nl/hoe-monteer-ik-een-brandslang/"
+        },
+        {
+          "titel": "Tot 15% korting op onze brandveiligheids­diensten",
+          "url": "https://brandpreventietechniek.nl/michaelboon/"
+        },
+        {
+          "titel": "Wat is het afpersen van een droge blusleiding en hoe vaak is het verplicht?",
+          "url": "https://brandpreventietechniek.nl/wat-is-afpersen-van-een-droge-blusleiding/"
+        },
+        {
+          "titel": "Wat is een brandmeldinstallatie en hoe werkt het systeem?",
+          "url": "https://brandpreventietechniek.nl/wat-is-een-brandmeldinstallatie-en-hoe-werkt-het-systeem/"
+        },
+        {
+          "titel": "Wat is het verschil tussen NEN 1010 en NEN 3140?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-nen-1010-en-nen-3140/"
+        },
+        {
+          "titel": "Wat kost het keuren van een brandslanghaspel?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-een-brandslanghaspel-keuring/"
+        },
+        {
+          "titel": "Wie is verantwoordelijk voor de brandveiligheid van een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/wie-is-verantwoordelijk-voor-de-brandveiligheid-van-een-bedrijfspand/"
+        },
+        {
+          "titel": "Klant worden bij Brandpreventie Techniek – uw partner in brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/word-klant/"
+        },
+        {
+          "titel": "Zijn rookmelders verplicht?",
+          "url": "https://brandpreventietechniek.nl/zijn-rookmelders-verplicht/"
+        },
+        {
+          "titel": "Checklist brandveiligheid bedrijfspand: wat moet u regelen?",
+          "url": "https://brandpreventietechniek.nl/checklist-brandveiligheid-bedrijfspand/"
+        },
+        {
+          "titel": "Periodiek onderhoud van uw droge blusleiding",
+          "url": "https://brandpreventietechniek.nl/droge-blusleiding-onderhoud/"
+        },
+        {
+          "titel": "Kennisbank brandpreventie",
+          "url": "https://brandpreventietechniek.nl/kennisbank/"
+        },
+        {
+          "titel": "Wat is NEN 1010 en welke gebouwen vallen eronder?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-1010-en-welke-gebouwen-vallen-eronder/"
+        },
+        {
+          "titel": "Wat kost een volledig brandveiligheidsaudit voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-een-volledig-brandveiligheidsaudit-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Advies en begeleiding in de bouw",
+          "url": "https://brandpreventietechniek.nl/advies-en-begeleiding-in-de-bouw/"
+        },
+        {
+          "titel": "Brandmeldinstallatie basis",
+          "url": "https://brandpreventietechniek.nl/brandmelder-installatie-en-service/"
+        },
+        {
+          "titel": "Brandmeldinstallatie laten certificeren",
+          "url": "https://brandpreventietechniek.nl/brandmeldinstallatie-certificering/"
+        },
+        {
+          "titel": "Ontruimingsalarminstallatie laten certificeren",
+          "url": "https://brandpreventietechniek.nl/certificering-ontruimingsinstallatie/"
+        },
+        {
+          "titel": "Evacuatieplan laten opstellen — een veilige, effectieve ontruiming conform NEN 8112",
+          "url": "https://brandpreventietechniek.nl/evacuatieplan/"
+        },
+        {
+          "titel": "Noodplan laten opstellen — alle noodprocedures helder en praktijkgericht",
+          "url": "https://brandpreventietechniek.nl/noodplan/"
+        },
+        {
+          "titel": "Noodverlichting",
+          "url": "https://brandpreventietechniek.nl/noodverlichting/"
+        },
+        {
+          "titel": "Brandmeldinstallatie laten onderhouden",
+          "url": "https://brandpreventietechniek.nl/onderhoud-brandmeldinstallatie/"
+        },
+        {
+          "titel": "Ontruimingsplattegrond",
+          "url": "https://brandpreventietechniek.nl/ontruimingsplattegrond/"
+        },
+        {
+          "titel": "Ontruimingsplattegronden laten maken — duidelijk, professioneel en NEN-conform",
+          "url": "https://brandpreventietechniek.nl/ontruimingsplattegronden/"
+        },
+        {
+          "titel": "RI&E laten opstellen door Brandpreventie Techniek",
+          "url": "https://brandpreventietechniek.nl/rie-laten-opstellen-door-brandpreventie-techniek/"
+        },
+        {
+          "titel": "Brandwerende afdichtingen",
+          "url": "https://brandpreventietechniek.nl/wat-zijn-brandwerende-afdichtingen/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 2559",
+      "toelichting_van_de_site": "NEN 2559 is de Nederlandse norm die beschrijft hoe draagbare blustoestellen geïnspecteerd en onderhouden moeten worden.",
+      "bron": "https://brandpreventietechniek.nl/wat-is-nen-2559-en-wat-betekent-deze-norm-voor-uw-brandblusser/",
+      "paginas": [
+        {
+          "titel": "Wat is NEN 2559 en wat betekent deze norm voor uw brandblusser?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-2559-en-wat-betekent-deze-norm-voor-uw-brandblusser/"
+        },
+        {
+          "titel": "Wat is het verschil tussen NEN 2559 en NEN 4001?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-nen-2559-en-nen-4001/"
+        },
+        {
+          "titel": "Hoe vaak moet een brandblusser gekeurd worden?",
+          "url": "https://brandpreventietechniek.nl/hoe-vaak-moet-een-brandblusser-gekeurd-worden/"
+        },
+        {
+          "titel": "Brandblusser laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandblusser-onderhoud-keuring/"
+        },
+        {
+          "titel": "Wie mag een brandblusser keuren?",
+          "url": "https://brandpreventietechniek.nl/wie-mag-een-brandblusser-keuren/"
+        },
+        {
+          "titel": "Wat kost een brandblusserkeuring voor bedrijven?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-een-brandblusserkeuring/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Kennisbank brandpreventie",
+          "url": "https://brandpreventietechniek.nl/kennisbank/"
+        },
+        {
+          "titel": "Prijslijst Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.nl/prijzenlijst/"
+        },
+        {
+          "titel": "Wat kost een volledig brandveiligheidsaudit voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-een-volledig-brandveiligheidsaudit-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/welke-keuringen-zijn-verplicht-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Wettelijke verplichtingen blusmiddelen",
+          "url": "https://brandpreventietechniek.nl/wettelijke-verplichtingen/"
+        },
+        {
+          "titel": "AED onderhoud, controle en keuring",
+          "url": "https://brandpreventietechniek.nl/aed-controle-keuring-onderhoud/"
+        },
+        {
+          "titel": "Brandslanghaspel laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandslanghaspel-onderhoud-keuring/"
+        },
+        {
+          "titel": "Hoeveel brandblussers heb ik nodig in mijn bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/hoeveel-brandblussers-heb-ik-nodig-in-mijn-bedrijfspand/"
+        },
+        {
+          "titel": "Wat is NEN 3140 en wie is verantwoordelijk voor de uitvoering?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-3140-en-wie-is-verantwoordelijk-voor-de-uitvoering/"
+        },
+        {
+          "titel": "Checklist brandveiligheid bedrijfspand: wat moet u regelen?",
+          "url": "https://brandpreventietechniek.nl/checklist-brandveiligheid-bedrijfspand/"
+        },
+        {
+          "titel": "Wat is een brandmeldinstallatie en hoe werkt het systeem?",
+          "url": "https://brandpreventietechniek.nl/wat-is-een-brandmeldinstallatie-en-hoe-werkt-het-systeem/"
+        },
+        {
+          "titel": "Wat is het verschil tussen een brandmeldinstallatie en een ontruimingsinstallatie?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-een-brandmeldinstallatie-en-een-ontruimingsinstallati/"
+        },
+        {
+          "titel": "Wat is het verschil tussen een brandwerende en een rookwerende afdichting bij doorvoeren?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-een-brandwerende-en-een-rookwerende-afdichting-bij-do/"
+        },
+        {
+          "titel": "Wat is het verschil tussen NEN 1010 en NEN 3140?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-nen-1010-en-nen-3140/"
+        },
+        {
+          "titel": "Wat is NEN 1010 en welke gebouwen vallen eronder?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-1010-en-welke-gebouwen-vallen-eronder/"
+        },
+        {
+          "titel": "Wat is NEN 2535 en voor welke gebouwen geldt deze norm?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-2535-en-voor-welke-gebouwen-geldt-deze-norm/"
+        },
+        {
+          "titel": "Wat is Scope 10 bij elektrotechnische keuringen?",
+          "url": "https://brandpreventietechniek.nl/wat-is-scope-10-bij-elektrotechnische-keuringen/"
+        },
+        {
+          "titel": "Wat wordt er gecontroleerd bij een brandblusserkeuring?",
+          "url": "https://brandpreventietechniek.nl/wat-wordt-er-gecontroleerd-bij-een-brandblusserkeuring/"
+        },
+        {
+          "titel": "Is AED-onderhoud verplicht?",
+          "url": "https://brandpreventietechniek.nl/aed-onderhoud-en-keuring/"
+        },
+        {
+          "titel": "Arbeidsmiddelen laten keuren, Arbo-conform",
+          "url": "https://brandpreventietechniek.nl/arbeidsmiddelen-keuren/"
+        },
+        {
+          "titel": "Brandblusser gebruiken: zo doet u het in 4 stappen",
+          "url": "https://brandpreventietechniek.nl/hoe-gebruik-je-een-brandblusser/"
+        },
+        {
+          "titel": "Is een AED verplicht op het werk?",
+          "url": "https://brandpreventietechniek.nl/is-een-aed-verplicht-op-het-werk/"
+        },
+        {
+          "titel": "Tot 15% korting op onze brandveiligheids­diensten",
+          "url": "https://brandpreventietechniek.nl/michaelboon/"
+        },
+        {
+          "titel": "NEN 1010 keuring voor nieuwe elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-1010-keuring/"
+        },
+        {
+          "titel": "NEN 3140 keuring van bestaande elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-3140-keuring/"
+        },
+        {
+          "titel": "Scope 10 keuring: brandveiligheid elektrisch materieel",
+          "url": "https://brandpreventietechniek.nl/scope-10-keuring/"
+        },
+        {
+          "titel": "Scope 12 keuring voor zonnestroominstallaties",
+          "url": "https://brandpreventietechniek.nl/scope-12-keuring/"
+        },
+        {
+          "titel": "Scope 8 keuring: arbeidsveiligheid elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/scope-8-keuring/"
+        },
+        {
+          "titel": "Wat kost brandveiligheid voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-brandveiligheid-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Wat kost het keuren van een brandslanghaspel?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-een-brandslanghaspel-keuring/"
+        },
+        {
+          "titel": "Wat kost het plaatsen van noodverlichting?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-noodverlichting-laten-plaatsen/"
+        },
+        {
+          "titel": "Uw totaalpartner in brandbeveiliging",
+          "url": "https://brandpreventietechniek.nl/"
+        },
+        {
+          "titel": "Noodverlichting laten controleren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/controle-en-keuring-noodverlichting/"
+        },
+        {
+          "titel": "Over Brandpreventie Techniek",
+          "url": "https://brandpreventietechniek.nl/over-ons/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 3140",
+      "toelichting_van_de_site": "Brandpreventie Techniek keurt bestaande elektrische installaties en arbeidsmiddelen periodiek conform NEN 3140.",
+      "bron": "https://brandpreventietechniek.nl/nen-3140-keuring/",
+      "paginas": [
+        {
+          "titel": "NEN 3140 keuring van bestaande elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-3140-keuring/"
+        },
+        {
+          "titel": "Wat is NEN 3140 en wie is verantwoordelijk voor de uitvoering?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-3140-en-wie-is-verantwoordelijk-voor-de-uitvoering/"
+        },
+        {
+          "titel": "NEN 3140",
+          "url": "https://brandpreventietechniek.nl/nen-3140/"
+        },
+        {
+          "titel": "Wat is het verschil tussen NEN 1010 en NEN 3140?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-nen-1010-en-nen-3140/"
+        },
+        {
+          "titel": "Wat is NEN 1010 en welke gebouwen vallen eronder?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-1010-en-welke-gebouwen-vallen-eronder/"
+        },
+        {
+          "titel": "Arbeidsmiddelen laten keuren, Arbo-conform",
+          "url": "https://brandpreventietechniek.nl/arbeidsmiddelen-keuren/"
+        },
+        {
+          "titel": "Prijslijst Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.nl/prijzenlijst/"
+        },
+        {
+          "titel": "Scope 8 keuring: arbeidsveiligheid elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/scope-8-keuring/"
+        },
+        {
+          "titel": "Arbeidsmiddelen",
+          "url": "https://brandpreventietechniek.nl/arbeidsmiddelen/"
+        },
+        {
+          "titel": "NEN 1010 keuring voor nieuwe elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-1010-keuring/"
+        },
+        {
+          "titel": "Wat is Scope 10 bij elektrotechnische keuringen?",
+          "url": "https://brandpreventietechniek.nl/wat-is-scope-10-bij-elektrotechnische-keuringen/"
+        },
+        {
+          "titel": "Scope 10 keuring: brandveiligheid elektrisch materieel",
+          "url": "https://brandpreventietechniek.nl/scope-10-keuring/"
+        },
+        {
+          "titel": "Is een Scope 8 of Scope 10 keuring verplicht?",
+          "url": "https://brandpreventietechniek.nl/is-een-scope-8-of-scope-10-keuring-verplicht/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Hoe vaak moet een brandblusser gekeurd worden?",
+          "url": "https://brandpreventietechniek.nl/hoe-vaak-moet-een-brandblusser-gekeurd-worden/"
+        },
+        {
+          "titel": "Kennisbank brandpreventie",
+          "url": "https://brandpreventietechniek.nl/kennisbank/"
+        },
+        {
+          "titel": "Welke keuringsstickers voor elektrisch gereedschap?",
+          "url": "https://brandpreventietechniek.nl/welke-keuringsstickers-voor-elektrisch-gereedschap/"
+        },
+        {
+          "titel": "Tot 15% korting op onze brandveiligheids­diensten",
+          "url": "https://brandpreventietechniek.nl/michaelboon/"
+        },
+        {
+          "titel": "Scope 12 keuring voor zonnestroominstallaties",
+          "url": "https://brandpreventietechniek.nl/scope-12-keuring/"
+        },
+        {
+          "titel": "Wat is NEN 2559 en wat betekent deze norm voor uw brandblusser?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-2559-en-wat-betekent-deze-norm-voor-uw-brandblusser/"
+        },
+        {
+          "titel": "Wat kost een volledig brandveiligheidsaudit voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-een-volledig-brandveiligheidsaudit-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Direct hulp bij brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/direct-hulp/"
+        },
+        {
+          "titel": "Over Brandpreventie Techniek",
+          "url": "https://brandpreventietechniek.nl/over-ons/"
+        },
+        {
+          "titel": "Uw totaalpartner in brandbeveiliging",
+          "url": "https://brandpreventietechniek.nl/"
+        },
+        {
+          "titel": "BHV en EHBO",
+          "url": "https://brandpreventietechniek.nl/bhv-en-ehbo/"
+        },
+        {
+          "titel": "Noodverlichting laten controleren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/controle-en-keuring-noodverlichting/"
+        },
+        {
+          "titel": "Wat is NEN 2535 en voor welke gebouwen geldt deze norm?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-2535-en-voor-welke-gebouwen-geldt-deze-norm/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/welke-keuringen-zijn-verplicht-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Checklist brandveiligheid bedrijfspand: wat moet u regelen?",
+          "url": "https://brandpreventietechniek.nl/checklist-brandveiligheid-bedrijfspand/"
+        },
+        {
+          "titel": "Noodverlichting",
+          "url": "https://brandpreventietechniek.nl/noodverlichting/"
+        },
+        {
+          "titel": "Onderhoud mechanische ventilatie & kanaalreiniging in heel Nederland",
+          "url": "https://brandpreventietechniek.nl/onderhoud-mechanische-ventilatie/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 1010",
+      "toelichting_van_de_site": "Een NEN 1010-keuring toont aan dat een nieuwe of aangepaste elektrische installatie voldoet aan NEN 1010.",
+      "bron": "https://brandpreventietechniek.nl/nen-1010-keuring/",
+      "paginas": [
+        {
+          "titel": "NEN 1010 keuring voor nieuwe elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-1010-keuring/"
+        },
+        {
+          "titel": "Wat is het verschil tussen NEN 1010 en NEN 3140?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-nen-1010-en-nen-3140/"
+        },
+        {
+          "titel": "Wat is NEN 1010 en welke gebouwen vallen eronder?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-1010-en-welke-gebouwen-vallen-eronder/"
+        },
+        {
+          "titel": "Wat is NEN 3140 en wie is verantwoordelijk voor de uitvoering?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-3140-en-wie-is-verantwoordelijk-voor-de-uitvoering/"
+        },
+        {
+          "titel": "Wat is Scope 10 bij elektrotechnische keuringen?",
+          "url": "https://brandpreventietechniek.nl/wat-is-scope-10-bij-elektrotechnische-keuringen/"
+        },
+        {
+          "titel": "NEN 3140 keuring van bestaande elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-3140-keuring/"
+        },
+        {
+          "titel": "Wat kost een volledig brandveiligheidsaudit voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-een-volledig-brandveiligheidsaudit-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Tot 15% korting op onze brandveiligheids­diensten",
+          "url": "https://brandpreventietechniek.nl/michaelboon/"
+        },
+        {
+          "titel": "Arbeidsmiddelen laten keuren, Arbo-conform",
+          "url": "https://brandpreventietechniek.nl/arbeidsmiddelen-keuren/"
+        },
+        {
+          "titel": "Hoe vaak moet een brandblusser gekeurd worden?",
+          "url": "https://brandpreventietechniek.nl/hoe-vaak-moet-een-brandblusser-gekeurd-worden/"
+        },
+        {
+          "titel": "Kennisbank brandpreventie",
+          "url": "https://brandpreventietechniek.nl/kennisbank/"
+        },
+        {
+          "titel": "Scope 10 keuring: brandveiligheid elektrisch materieel",
+          "url": "https://brandpreventietechniek.nl/scope-10-keuring/"
+        },
+        {
+          "titel": "Scope 12 keuring voor zonnestroominstallaties",
+          "url": "https://brandpreventietechniek.nl/scope-12-keuring/"
+        },
+        {
+          "titel": "Scope 8 keuring: arbeidsveiligheid elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/scope-8-keuring/"
+        },
+        {
+          "titel": "Wat is een brandcompartiment en waarom is de indeling wettelijk verplicht?",
+          "url": "https://brandpreventietechniek.nl/wat-is-een-brandcompartiment-en-waarom-is-de-indeling-wettelijk-verplicht/"
+        },
+        {
+          "titel": "Wat is een brandmeldinstallatie en hoe werkt het systeem?",
+          "url": "https://brandpreventietechniek.nl/wat-is-een-brandmeldinstallatie-en-hoe-werkt-het-systeem/"
+        },
+        {
+          "titel": "Wat is het verschil tussen een brandmeldinstallatie en een ontruimingsinstallatie?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-een-brandmeldinstallatie-en-een-ontruimingsinstallati/"
+        },
+        {
+          "titel": "Wat is NEN 2535 en voor welke gebouwen geldt deze norm?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-2535-en-voor-welke-gebouwen-geldt-deze-norm/"
+        },
+        {
+          "titel": "Wat is NEN 2559 en wat betekent deze norm voor uw brandblusser?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-2559-en-wat-betekent-deze-norm-voor-uw-brandblusser/"
+        },
+        {
+          "titel": "Noodverlichting laten controleren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/controle-en-keuring-noodverlichting/"
+        },
+        {
+          "titel": "NEN 3140",
+          "url": "https://brandpreventietechniek.nl/nen-3140/"
+        },
+        {
+          "titel": "Uw totaalpartner in brandbeveiliging",
+          "url": "https://brandpreventietechniek.nl/"
+        },
+        {
+          "titel": "Noodverlichting",
+          "url": "https://brandpreventietechniek.nl/noodverlichting/"
+        },
+        {
+          "titel": "Over Brandpreventie Techniek",
+          "url": "https://brandpreventietechniek.nl/over-ons/"
+        },
+        {
+          "titel": "Prijslijst Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.nl/prijzenlijst/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN 671-3",
+      "toelichting_van_de_site": "Brandpreventie Techniek keurt en onderhoudt brandslanghaspels conform NEN-EN 671-3.",
+      "bron": "https://brandpreventietechniek.nl/brandslanghaspel-onderhoud-keuring/",
+      "paginas": [
+        {
+          "titel": "Brandslanghaspel laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandslanghaspel-onderhoud-keuring/"
+        },
+        {
+          "titel": "Wat kost het keuren van een brandslanghaspel?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-een-brandslanghaspel-keuring/"
+        },
+        {
+          "titel": "Prijslijst Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.nl/prijzenlijst/"
+        },
+        {
+          "titel": "Wat is NEN 2559 en wat betekent deze norm voor uw brandblusser?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-2559-en-wat-betekent-deze-norm-voor-uw-brandblusser/"
+        },
+        {
+          "titel": "Brandblusser laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandblusser-onderhoud-keuring/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/welke-keuringen-zijn-verplicht-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Checklist brandveiligheid bedrijfspand: wat moet u regelen?",
+          "url": "https://brandpreventietechniek.nl/checklist-brandveiligheid-bedrijfspand/"
+        },
+        {
+          "titel": "Hoe monteer ik een brandslang?",
+          "url": "https://brandpreventietechniek.nl/hoe-monteer-ik-een-brandslang/"
+        },
+        {
+          "titel": "Tot 15% korting op onze brandveiligheids­diensten",
+          "url": "https://brandpreventietechniek.nl/michaelboon/"
+        },
+        {
+          "titel": "Wat kost brandveiligheid voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-brandveiligheid-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Wettelijke verplichtingen blusmiddelen",
+          "url": "https://brandpreventietechniek.nl/wettelijke-verplichtingen/"
+        },
+        {
+          "titel": "Arbeidsmiddelen laten keuren, Arbo-conform",
+          "url": "https://brandpreventietechniek.nl/arbeidsmiddelen-keuren/"
+        },
+        {
+          "titel": "NEN 1010 keuring voor nieuwe elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-1010-keuring/"
+        },
+        {
+          "titel": "NEN 3140 keuring van bestaande elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-3140-keuring/"
+        },
+        {
+          "titel": "Scope 10 keuring: brandveiligheid elektrisch materieel",
+          "url": "https://brandpreventietechniek.nl/scope-10-keuring/"
+        },
+        {
+          "titel": "Scope 12 keuring voor zonnestroominstallaties",
+          "url": "https://brandpreventietechniek.nl/scope-12-keuring/"
+        },
+        {
+          "titel": "Scope 8 keuring: arbeidsveiligheid elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/scope-8-keuring/"
+        },
+        {
+          "titel": "Wat kost een volledig brandveiligheidsaudit voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-een-volledig-brandveiligheidsaudit-voor-een-bedrijfspand/"
+        }
+      ]
+    },
+    {
+      "norm": "SCIOS Scope 10",
+      "toelichting_van_de_site": "Brandpreventie Techniek voert SCIOS Scope 10 keuringen uit conform NTA 8220, gericht op het brandrisico van elektrische installaties, apparatuur, machines en kabels.",
+      "bron": "https://brandpreventietechniek.nl/scope-10-keuring/",
+      "paginas": [
+        {
+          "titel": "Scope 10 keuring: brandveiligheid elektrisch materieel",
+          "url": "https://brandpreventietechniek.nl/scope-10-keuring/"
+        },
+        {
+          "titel": "Wat is Scope 10 bij elektrotechnische keuringen?",
+          "url": "https://brandpreventietechniek.nl/wat-is-scope-10-bij-elektrotechnische-keuringen/"
+        },
+        {
+          "titel": "Scope 8 keuring: arbeidsveiligheid elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/scope-8-keuring/"
+        },
+        {
+          "titel": "Is een Scope 8 of Scope 10 keuring verplicht?",
+          "url": "https://brandpreventietechniek.nl/is-een-scope-8-of-scope-10-keuring-verplicht/"
+        },
+        {
+          "titel": "NEN 3140 keuring van bestaande elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-3140-keuring/"
+        },
+        {
+          "titel": "Scope 12 keuring voor zonnestroominstallaties",
+          "url": "https://brandpreventietechniek.nl/scope-12-keuring/"
+        },
+        {
+          "titel": "Tot 15% korting op onze brandveiligheids­diensten",
+          "url": "https://brandpreventietechniek.nl/michaelboon/"
+        },
+        {
+          "titel": "Kennisbank brandpreventie",
+          "url": "https://brandpreventietechniek.nl/kennisbank/"
+        },
+        {
+          "titel": "Wat is NEN 3140 en wie is verantwoordelijk voor de uitvoering?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-3140-en-wie-is-verantwoordelijk-voor-de-uitvoering/"
+        },
+        {
+          "titel": "Arbeidsmiddelen laten keuren, Arbo-conform",
+          "url": "https://brandpreventietechniek.nl/arbeidsmiddelen-keuren/"
+        },
+        {
+          "titel": "Arbeidsmiddelen",
+          "url": "https://brandpreventietechniek.nl/arbeidsmiddelen/"
+        },
+        {
+          "titel": "Hoe vaak moet een brandblusser gekeurd worden?",
+          "url": "https://brandpreventietechniek.nl/hoe-vaak-moet-een-brandblusser-gekeurd-worden/"
+        },
+        {
+          "titel": "NEN 1010 keuring voor nieuwe elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-1010-keuring/"
+        },
+        {
+          "titel": "NEN 3140",
+          "url": "https://brandpreventietechniek.nl/nen-3140/"
+        },
+        {
+          "titel": "Wat is het verschil tussen NEN 1010 en NEN 3140?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-nen-1010-en-nen-3140/"
+        },
+        {
+          "titel": "Uw totaalpartner in brandbeveiliging",
+          "url": "https://brandpreventietechniek.nl/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Prijslijst Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.nl/prijzenlijst/"
+        }
+      ]
+    },
+    {
+      "norm": "SCIOS Scope 8",
+      "toelichting_van_de_site": "Brandpreventie Techniek voert SCIOS Scope 8 keuringen uit op bestaande elektrische installaties, gebaseerd op NEN 3140.",
+      "bron": "https://brandpreventietechniek.nl/scope-8-keuring/",
+      "paginas": [
+        {
+          "titel": "Scope 8 keuring: arbeidsveiligheid elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/scope-8-keuring/"
+        },
+        {
+          "titel": "Is een Scope 8 of Scope 10 keuring verplicht?",
+          "url": "https://brandpreventietechniek.nl/is-een-scope-8-of-scope-10-keuring-verplicht/"
+        },
+        {
+          "titel": "Tot 15% korting op onze brandveiligheids­diensten",
+          "url": "https://brandpreventietechniek.nl/michaelboon/"
+        },
+        {
+          "titel": "Wat is Scope 10 bij elektrotechnische keuringen?",
+          "url": "https://brandpreventietechniek.nl/wat-is-scope-10-bij-elektrotechnische-keuringen/"
+        },
+        {
+          "titel": "Scope 10 keuring: brandveiligheid elektrisch materieel",
+          "url": "https://brandpreventietechniek.nl/scope-10-keuring/"
+        },
+        {
+          "titel": "NEN 3140 keuring van bestaande elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-3140-keuring/"
+        },
+        {
+          "titel": "Scope 12 keuring voor zonnestroominstallaties",
+          "url": "https://brandpreventietechniek.nl/scope-12-keuring/"
+        },
+        {
+          "titel": "Kennisbank brandpreventie",
+          "url": "https://brandpreventietechniek.nl/kennisbank/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Arbeidsmiddelen laten keuren, Arbo-conform",
+          "url": "https://brandpreventietechniek.nl/arbeidsmiddelen-keuren/"
+        },
+        {
+          "titel": "Arbeidsmiddelen",
+          "url": "https://brandpreventietechniek.nl/arbeidsmiddelen/"
+        },
+        {
+          "titel": "NEN 1010 keuring voor nieuwe elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-1010-keuring/"
+        },
+        {
+          "titel": "NEN 3140",
+          "url": "https://brandpreventietechniek.nl/nen-3140/"
+        },
+        {
+          "titel": "Uw totaalpartner in brandbeveiliging",
+          "url": "https://brandpreventietechniek.nl/"
+        },
+        {
+          "titel": "Over Brandpreventie Techniek",
+          "url": "https://brandpreventietechniek.nl/over-ons/"
+        },
+        {
+          "titel": "Prijslijst Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.nl/prijzenlijst/"
+        },
+        {
+          "titel": "Wat is het verschil tussen NEN 1010 en NEN 3140?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-nen-1010-en-nen-3140/"
+        },
+        {
+          "titel": "Wat is NEN 3140 en wie is verantwoordelijk voor de uitvoering?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-3140-en-wie-is-verantwoordelijk-voor-de-uitvoering/"
+        }
+      ]
+    },
+    {
+      "norm": "SCIOS Scope 12",
+      "toelichting_van_de_site": "Brandpreventie Techniek keurt zonnestroominstallaties conform SCIOS Scope 12, van zonnepanelen en meterkast tot omvormers en optimizers.",
+      "bron": "https://brandpreventietechniek.nl/scope-12-keuring/",
+      "paginas": [
+        {
+          "titel": "Scope 12 keuring voor zonnestroominstallaties",
+          "url": "https://brandpreventietechniek.nl/scope-12-keuring/"
+        },
+        {
+          "titel": "Scope 10 keuring: brandveiligheid elektrisch materieel",
+          "url": "https://brandpreventietechniek.nl/scope-10-keuring/"
+        },
+        {
+          "titel": "Scope 8 keuring: arbeidsveiligheid elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/scope-8-keuring/"
+        },
+        {
+          "titel": "Tot 15% korting op onze brandveiligheids­diensten",
+          "url": "https://brandpreventietechniek.nl/michaelboon/"
+        },
+        {
+          "titel": "Is een Scope 8 of Scope 10 keuring verplicht?",
+          "url": "https://brandpreventietechniek.nl/is-een-scope-8-of-scope-10-keuring-verplicht/"
+        },
+        {
+          "titel": "Kennisbank brandpreventie",
+          "url": "https://brandpreventietechniek.nl/kennisbank/"
+        },
+        {
+          "titel": "Wat is Scope 10 bij elektrotechnische keuringen?",
+          "url": "https://brandpreventietechniek.nl/wat-is-scope-10-bij-elektrotechnische-keuringen/"
+        },
+        {
+          "titel": "Arbeidsmiddelen laten keuren, Arbo-conform",
+          "url": "https://brandpreventietechniek.nl/arbeidsmiddelen-keuren/"
+        },
+        {
+          "titel": "Arbeidsmiddelen",
+          "url": "https://brandpreventietechniek.nl/arbeidsmiddelen/"
+        },
+        {
+          "titel": "NEN 1010 keuring voor nieuwe elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-1010-keuring/"
+        },
+        {
+          "titel": "NEN 3140 keuring van bestaande elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-3140-keuring/"
+        },
+        {
+          "titel": "Uw totaalpartner in brandbeveiliging",
+          "url": "https://brandpreventietechniek.nl/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "NEN 3140",
+          "url": "https://brandpreventietechniek.nl/nen-3140/"
+        },
+        {
+          "titel": "Prijslijst Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.nl/prijzenlijst/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 2535",
+      "toelichting_van_de_site": "NEN 2535 is de norm die eisen stelt aan het ontwerp, de aanleg, de oplevering en het beheer van brandmeldinstallaties in Nederland.",
+      "bron": "https://brandpreventietechniek.nl/wat-is-nen-2535-en-voor-welke-gebouwen-geldt-deze-norm/",
+      "paginas": [
+        {
+          "titel": "Wat is NEN 2535 en voor welke gebouwen geldt deze norm?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-2535-en-voor-welke-gebouwen-geldt-deze-norm/"
+        },
+        {
+          "titel": "Wanneer is een BMI-certificaat verplicht?",
+          "url": "https://brandpreventietechniek.nl/wanneer-is-een-bmi-certificaat-verplicht/"
+        },
+        {
+          "titel": "Wat is het verschil tussen een brandmeldinstallatie en een ontruimingsinstallatie?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-een-brandmeldinstallatie-en-een-ontruimingsinstallati/"
+        },
+        {
+          "titel": "Hoe vaak moet een brandblusser gekeurd worden?",
+          "url": "https://brandpreventietechniek.nl/hoe-vaak-moet-een-brandblusser-gekeurd-worden/"
+        },
+        {
+          "titel": "Wat is NEN 3140 en wie is verantwoordelijk voor de uitvoering?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-3140-en-wie-is-verantwoordelijk-voor-de-uitvoering/"
+        },
+        {
+          "titel": "Advies en begeleiding in de bouw",
+          "url": "https://brandpreventietechniek.nl/advies-en-begeleiding-in-de-bouw/"
+        },
+        {
+          "titel": "Brandmeldinstallatie laten certificeren",
+          "url": "https://brandpreventietechniek.nl/brandmeldinstallatie-certificering/"
+        },
+        {
+          "titel": "Wat is een brandmeldinstallatie en hoe werkt het systeem?",
+          "url": "https://brandpreventietechniek.nl/wat-is-een-brandmeldinstallatie-en-hoe-werkt-het-systeem/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Brandmeldinstallatie laten onderhouden",
+          "url": "https://brandpreventietechniek.nl/onderhoud-brandmeldinstallatie/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 1594",
+      "toelichting_van_de_site": "Brandpreventie Techniek test uw droge blusleiding onder druk op dichtheid en betrouwbaarheid, conform NEN 1594.",
+      "bron": "https://brandpreventietechniek.nl/droge-blusleiding-afpersen/",
+      "paginas": [
+        {
+          "titel": "Droge blusleiding afpersen volgens NEN 1594",
+          "url": "https://brandpreventietechniek.nl/droge-blusleiding-afpersen/"
+        },
+        {
+          "titel": "Periodiek onderhoud van uw droge blusleiding",
+          "url": "https://brandpreventietechniek.nl/droge-blusleiding-onderhoud/"
+        },
+        {
+          "titel": "Wat is het afpersen van een droge blusleiding en hoe vaak is het verplicht?",
+          "url": "https://brandpreventietechniek.nl/wat-is-afpersen-van-een-droge-blusleiding/"
+        },
+        {
+          "titel": "Droge blusleiding aanleggen bij nieuwbouw en renovatie",
+          "url": "https://brandpreventietechniek.nl/droge-blusleiding-aanleggen/"
+        },
+        {
+          "titel": "Wettelijke verplichtingen blusmiddelen",
+          "url": "https://brandpreventietechniek.nl/wettelijke-verplichtingen/"
+        },
+        {
+          "titel": "Brandblusser laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandblusser-onderhoud-keuring/"
+        },
+        {
+          "titel": "Brandslanghaspel laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandslanghaspel-onderhoud-keuring/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Prijslijst Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.nl/prijzenlijst/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 2654-1",
+      "toelichting_van_de_site": "Brandpreventie Techniek onderhoudt uw brandmeldinstallatie (BMI) jaarlijks conform NEN 2654-1.",
+      "bron": "https://brandpreventietechniek.nl/onderhoud-brandmeldinstallatie/",
+      "paginas": [
+        {
+          "titel": "Brandmeldinstallatie laten onderhouden",
+          "url": "https://brandpreventietechniek.nl/onderhoud-brandmeldinstallatie/"
+        },
+        {
+          "titel": "Beheerderstaken BMI uitbesteden aan een specialist",
+          "url": "https://brandpreventietechniek.nl/beheerderstaken-brandmeldinstallatie/"
+        },
+        {
+          "titel": "Wanneer is een BMI-certificaat verplicht?",
+          "url": "https://brandpreventietechniek.nl/wanneer-is-een-bmi-certificaat-verplicht/"
+        },
+        {
+          "titel": "Wat kost het keuren van rookmelders en hittemelders?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-het-keuren-van-rookmelders/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/welke-keuringen-zijn-verplicht-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Checklist brandveiligheid bedrijfspand: wat moet u regelen?",
+          "url": "https://brandpreventietechniek.nl/checklist-brandveiligheid-bedrijfspand/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Prijslijst Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.nl/prijzenlijst/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 4001",
+      "toelichting_van_de_site": "NEN 4001 gaat over de plaatsing: hoeveel brandblussers u nodig hebt en waar ze hangen.",
+      "bron": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-nen-2559-en-nen-4001/",
+      "paginas": [
+        {
+          "titel": "Wat is het verschil tussen NEN 2559 en NEN 4001?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-nen-2559-en-nen-4001/"
+        },
+        {
+          "titel": "Hoeveel brandblussers heb ik nodig in mijn bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/hoeveel-brandblussers-heb-ik-nodig-in-mijn-bedrijfspand/"
+        },
+        {
+          "titel": "Wettelijke verplichtingen blusmiddelen",
+          "url": "https://brandpreventietechniek.nl/wettelijke-verplichtingen/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Kennisbank brandpreventie",
+          "url": "https://brandpreventietechniek.nl/kennisbank/"
+        },
+        {
+          "titel": "Brandblusser laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandblusser-onderhoud-keuring/"
+        },
+        {
+          "titel": "Over Brandpreventie Techniek",
+          "url": "https://brandpreventietechniek.nl/over-ons/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 1414",
+      "toelichting_van_de_site": "Bronnen: NEN 1414; NEN-EN ISO 7010; NEN 8112.",
+      "bron": "https://brandpreventietechniek.nl/ontruimingsplattegronden/",
+      "paginas": [
+        {
+          "titel": "Ontruimingsplattegronden laten maken — duidelijk, professioneel en NEN-conform",
+          "url": "https://brandpreventietechniek.nl/ontruimingsplattegronden/"
+        },
+        {
+          "titel": "Evacuatieplan laten opstellen — een veilige, effectieve ontruiming conform NEN 8112",
+          "url": "https://brandpreventietechniek.nl/evacuatieplan/"
+        },
+        {
+          "titel": "Ontruimingsplattegrond",
+          "url": "https://brandpreventietechniek.nl/ontruimingsplattegrond/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Noodplan laten opstellen — alle noodprocedures helder en praktijkgericht",
+          "url": "https://brandpreventietechniek.nl/noodplan/"
+        },
+        {
+          "titel": "Veiligheidsplan laten opstellen — integraal veiligheidsbeleid voor uw organisatie",
+          "url": "https://brandpreventietechniek.nl/veiligheidsplan/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 2484",
+      "toelichting_van_de_site": "Brandpreventie Techniek keurt uw elektrisch handgereedschap conform NEN 3140 en uw ladders, trappen en rolsteigers conform NEN 2484.",
+      "bron": "https://brandpreventietechniek.nl/arbeidsmiddelen-keuren/",
+      "paginas": [
+        {
+          "titel": "Arbeidsmiddelen laten keuren, Arbo-conform",
+          "url": "https://brandpreventietechniek.nl/arbeidsmiddelen-keuren/"
+        },
+        {
+          "titel": "NEN 1010 keuring voor nieuwe elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-1010-keuring/"
+        },
+        {
+          "titel": "NEN 3140 keuring van bestaande elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-3140-keuring/"
+        },
+        {
+          "titel": "Scope 10 keuring: brandveiligheid elektrisch materieel",
+          "url": "https://brandpreventietechniek.nl/scope-10-keuring/"
+        },
+        {
+          "titel": "Scope 12 keuring voor zonnestroominstallaties",
+          "url": "https://brandpreventietechniek.nl/scope-12-keuring/"
+        },
+        {
+          "titel": "Scope 8 keuring: arbeidsveiligheid elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/scope-8-keuring/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 8112",
+      "toelichting_van_de_site": "Onze evacuatieplannen sluiten aan op onder andere NEN 8112 (ontruimingsplannen), NEN 1414 (symbolen) en NEN-EN 1125 / NEN-EN 179 (paniek- en nooduitgangsbeslag).",
+      "bron": "https://brandpreventietechniek.nl/evacuatieplan/",
+      "paginas": [
+        {
+          "titel": "Evacuatieplan laten opstellen — een veilige, effectieve ontruiming conform NEN 8112",
+          "url": "https://brandpreventietechniek.nl/evacuatieplan/"
+        },
+        {
+          "titel": "Ontruimingsplattegronden laten maken — duidelijk, professioneel en NEN-conform",
+          "url": "https://brandpreventietechniek.nl/ontruimingsplattegronden/"
+        },
+        {
+          "titel": "Noodplan laten opstellen — alle noodprocedures helder en praktijkgericht",
+          "url": "https://brandpreventietechniek.nl/noodplan/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Tot 15% korting op onze brandveiligheids­diensten",
+          "url": "https://brandpreventietechniek.nl/michaelboon/"
+        },
+        {
+          "titel": "Veiligheidsplan laten opstellen — integraal veiligheidsbeleid voor uw organisatie",
+          "url": "https://brandpreventietechniek.nl/veiligheidsplan/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN 1838",
+      "toelichting_van_de_site": "Brandpreventie Techniek controleert en onderhoudt noodverlichting volgens NEN-EN 50172 en NEN-EN 1838, zodat vluchtwegen en nooduitgangen bij een stroomstoring of calamiteit altijd zichtbaar en veilig begaanbaar blijven.",
+      "bron": "https://brandpreventietechniek.nl/controle-en-keuring-noodverlichting/",
+      "paginas": [
+        {
+          "titel": "Noodverlichting laten controleren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/controle-en-keuring-noodverlichting/"
+        },
+        {
+          "titel": "Prijslijst Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.nl/prijzenlijst/"
+        },
+        {
+          "titel": "Wat kost het plaatsen van noodverlichting?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-noodverlichting-laten-plaatsen/"
+        },
+        {
+          "titel": "Noodverlichting",
+          "url": "https://brandpreventietechniek.nl/noodverlichting/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/welke-keuringen-zijn-verplicht-voor-een-bedrijfspand/"
+        }
+      ]
+    },
+    {
+      "norm": "NTA 8220",
+      "toelichting_van_de_site": "Brandpreventie Techniek voert SCIOS Scope 10 keuringen uit conform NTA 8220, gericht op het brandrisico van elektrische installaties, apparatuur, machines en kabels.",
+      "bron": "https://brandpreventietechniek.nl/scope-10-keuring/",
+      "paginas": [
+        {
+          "titel": "Scope 10 keuring: brandveiligheid elektrisch materieel",
+          "url": "https://brandpreventietechniek.nl/scope-10-keuring/"
+        },
+        {
+          "titel": "Is een Scope 8 of Scope 10 keuring verplicht?",
+          "url": "https://brandpreventietechniek.nl/is-een-scope-8-of-scope-10-keuring-verplicht/"
+        },
+        {
+          "titel": "NEN 3140 keuring van bestaande elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/nen-3140-keuring/"
+        },
+        {
+          "titel": "Kennisbank brandpreventie",
+          "url": "https://brandpreventietechniek.nl/kennisbank/"
+        },
+        {
+          "titel": "Tot 15% korting op onze brandveiligheids­diensten",
+          "url": "https://brandpreventietechniek.nl/michaelboon/"
+        },
+        {
+          "titel": "Scope 8 keuring: arbeidsveiligheid elektrische installaties",
+          "url": "https://brandpreventietechniek.nl/scope-8-keuring/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN 50172",
+      "toelichting_van_de_site": "Brandpreventie Techniek controleert en onderhoudt noodverlichting volgens NEN-EN 50172 en NEN-EN 1838, zodat vluchtwegen en nooduitgangen bij een stroomstoring of calamiteit altijd zichtbaar en veilig begaanbaar blijven.",
+      "bron": "https://brandpreventietechniek.nl/controle-en-keuring-noodverlichting/",
+      "paginas": [
+        {
+          "titel": "Noodverlichting laten controleren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/controle-en-keuring-noodverlichting/"
+        },
+        {
+          "titel": "Wat kost het plaatsen van noodverlichting?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-noodverlichting-laten-plaatsen/"
+        },
+        {
+          "titel": "Prijslijst Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.nl/prijzenlijst/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/welke-keuringen-zijn-verplicht-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Checklist brandveiligheid bedrijfspand: wat moet u regelen?",
+          "url": "https://brandpreventietechniek.nl/checklist-brandveiligheid-bedrijfspand/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN 671",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Brandblusser laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandblusser-onderhoud-keuring/"
+        },
+        {
+          "titel": "Brandslanghaspel laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandslanghaspel-onderhoud-keuring/"
+        },
+        {
+          "titel": "Over Brandpreventie Techniek",
+          "url": "https://brandpreventietechniek.nl/over-ons/"
+        },
+        {
+          "titel": "Wat kost een volledig brandveiligheidsaudit voor een bedrijfspand?",
+          "url": "https://brandpreventietechniek.nl/wat-kost-een-volledig-brandveiligheidsaudit-voor-een-bedrijfspand/"
+        },
+        {
+          "titel": "Wettelijke verplichtingen blusmiddelen",
+          "url": "https://brandpreventietechniek.nl/wettelijke-verplichtingen/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 2575",
+      "toelichting_van_de_site": "Voor de ontruimingsinstallatie geldt NEN 2575 met vergelijkbare eisen.",
+      "bron": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-een-brandmeldinstallatie-en-een-ontruimingsinstallati/",
+      "paginas": [
+        {
+          "titel": "Wat is het verschil tussen een brandmeldinstallatie en een ontruimingsinstallatie?",
+          "url": "https://brandpreventietechniek.nl/wat-is-het-verschil-tussen-een-brandmeldinstallatie-en-een-ontruimingsinstallati/"
+        },
+        {
+          "titel": "Wat is NEN 2535 en voor welke gebouwen geldt deze norm?",
+          "url": "https://brandpreventietechniek.nl/wat-is-nen-2535-en-voor-welke-gebouwen-geldt-deze-norm/"
+        },
+        {
+          "titel": "Advies en begeleiding in de bouw",
+          "url": "https://brandpreventietechniek.nl/advies-en-begeleiding-in-de-bouw/"
+        },
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        }
+      ]
+    },
+    {
+      "norm": "EN 13501-2",
+      "toelichting_van_de_site": "Brandpreventie Techniek beschermt stalen constructies met brandwerende bekleding of spuitpleister, conform EN 13501-2 en het Besluit bouwwerken leefomgeving, zodat de constructie voldoende lang blijft staan.",
+      "bron": "https://brandpreventietechniek.nl/staalbekleding/",
+      "paginas": [
+        {
+          "titel": "Brandwerende bescherming van stalen constructies",
+          "url": "https://brandpreventietechniek.nl/staalbekleding/"
+        },
+        {
+          "titel": "Passieve brandveiligheid: bouwkundige bescherming tegen brand en rook",
+          "url": "https://brandpreventietechniek.nl/passieve-brandveiligheid/"
+        },
+        {
+          "titel": "Brandbescherming van Stalen Constructies",
+          "url": "https://brandpreventietechniek.nl/staalbekleding-brandpreventie/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 2654",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Beheerderstaken BMI uitbesteden aan een specialist",
+          "url": "https://brandpreventietechniek.nl/beheerderstaken-brandmeldinstallatie/"
+        },
+        {
+          "titel": "Brandmeldinstallatie laten onderhouden",
+          "url": "https://brandpreventietechniek.nl/onderhoud-brandmeldinstallatie/"
+        },
+        {
+          "titel": "Wanneer is een BMI-certificaat verplicht?",
+          "url": "https://brandpreventietechniek.nl/wanneer-is-een-bmi-certificaat-verplicht/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN 1366-3",
+      "toelichting_van_de_site": "Brandpreventie Techniek legt deze doorvoeren aan en onderhoudt ze conform NEN-EN 1366-3, zodat de brandwerendheid van de wand of vloer intact blijft.",
+      "bron": "https://brandpreventietechniek.nl/brandwerende-doorvoeren/",
+      "paginas": [
+        {
+          "titel": "Brandwerende doorvoeren laten aanleggen en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandwerende-doorvoeren/"
+        },
+        {
+          "titel": "Brandwerende afdichtingen laten aanbrengen en controleren",
+          "url": "https://brandpreventietechniek.nl/brandwerende-afdichtingen/"
+        },
+        {
+          "titel": "Passieve brandveiligheid: bouwkundige bescherming tegen brand en rook",
+          "url": "https://brandpreventietechniek.nl/passieve-brandveiligheid/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN 671-1",
+      "toelichting_van_de_site": "De plaatsing moet voldoen aan de regels van het Besluit bouwwerken leefomgeving (Bbl) en de NEN-normen, zoals NEN-EN 671-1.",
+      "bron": "https://brandpreventietechniek.nl/hoe-monteer-ik-een-brandslang/",
+      "paginas": [
+        {
+          "titel": "Hoe monteer ik een brandslang?",
+          "url": "https://brandpreventietechniek.nl/hoe-monteer-ik-een-brandslang/"
+        },
+        {
+          "titel": "Brandslanghaspel laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandslanghaspel-onderhoud-keuring/"
+        },
+        {
+          "titel": "Prijslijst Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.nl/prijzenlijst/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN ISO 7010",
+      "toelichting_van_de_site": "Bronnen: NEN 1414; NEN-EN ISO 7010; NEN 8112.",
+      "bron": "https://brandpreventietechniek.nl/ontruimingsplattegronden/",
+      "paginas": [
+        {
+          "titel": "Ontruimingsplattegronden laten maken — duidelijk, professioneel en NEN-conform",
+          "url": "https://brandpreventietechniek.nl/ontruimingsplattegronden/"
+        },
+        {
+          "titel": "Noodplan laten opstellen — alle noodprocedures helder en praktijkgericht",
+          "url": "https://brandpreventietechniek.nl/noodplan/"
+        },
+        {
+          "titel": "Veiligheidsplan laten opstellen — integraal veiligheidsbeleid voor uw organisatie",
+          "url": "https://brandpreventietechniek.nl/veiligheidsplan/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 2659",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Brandblusser laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandblusser-onderhoud-keuring/"
+        },
+        {
+          "titel": "Brandslanghaspel laten keuren en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandslanghaspel-onderhoud-keuring/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 3011",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Ontruimingsplattegronden laten maken — duidelijk, professioneel en NEN-conform",
+          "url": "https://brandpreventietechniek.nl/ontruimingsplattegronden/"
+        },
+        {
+          "titel": "Wettelijke verplichtingen blusmiddelen",
+          "url": "https://brandpreventietechniek.nl/wettelijke-verplichtingen/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 6053",
+      "toelichting_van_de_site": "Brandpreventie Techniek inspecteert, test en onderhoudt brandkleppen in ventilatiesystemen, conform NEN-EN 15650 en NEN 6053.",
+      "bron": "https://brandpreventietechniek.nl/brandkleppen/",
+      "paginas": [
+        {
+          "titel": "Brandkleppen laten keuren, testen en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandkleppen/"
+        },
+        {
+          "titel": "Passieve brandveiligheid: bouwkundige bescherming tegen brand en rook",
+          "url": "https://brandpreventietechniek.nl/passieve-brandveiligheid/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 6068",
+      "toelichting_van_de_site": "Brandpreventie Techniek dicht openingen rond kabels, leidingen en kanalen in brandwerende wanden en vloeren af met geteste, CE-gecertificeerde materialen, afgestemd op de vereiste WBDBO (NEN 6068).",
+      "bron": "https://brandpreventietechniek.nl/brandwerende-afdichtingen/",
+      "paginas": [
+        {
+          "titel": "Brandwerende afdichtingen laten aanbrengen en controleren",
+          "url": "https://brandpreventietechniek.nl/brandwerende-afdichtingen/"
+        },
+        {
+          "titel": "Advies en begeleiding in de bouw",
+          "url": "https://brandpreventietechniek.nl/advies-en-begeleiding-in-de-bouw/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN 15650",
+      "toelichting_van_de_site": "Brandpreventie Techniek inspecteert, test en onderhoudt brandkleppen in ventilatiesystemen, conform NEN-EN 15650 en NEN 6053.",
+      "bron": "https://brandpreventietechniek.nl/brandkleppen/",
+      "paginas": [
+        {
+          "titel": "Brandkleppen laten keuren, testen en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandkleppen/"
+        },
+        {
+          "titel": "Passieve brandveiligheid: bouwkundige bescherming tegen brand en rook",
+          "url": "https://brandpreventietechniek.nl/passieve-brandveiligheid/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN 1634-1",
+      "toelichting_van_de_site": "Brandpreventie Techniek inspecteert en onderhoudt branddeuren, inclusief het zelfsluitende mechanisme, conform de eisen uit het Besluit bouwwerken leefomgeving en NEN-EN 1634-1.",
+      "bron": "https://brandpreventietechniek.nl/branddeuren/",
+      "paginas": [
+        {
+          "titel": "Branddeuren laten inspecteren, onderhouden en repareren",
+          "url": "https://brandpreventietechniek.nl/branddeuren/"
+        },
+        {
+          "titel": "Passieve brandveiligheid: bouwkundige bescherming tegen brand en rook",
+          "url": "https://brandpreventietechniek.nl/passieve-brandveiligheid/"
+        }
+      ]
+    },
+    {
+      "norm": "EN 13501",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Brandwerende afdichtingen",
+          "url": "https://brandpreventietechniek.nl/wat-zijn-brandwerende-afdichtingen/"
+        }
+      ]
+    },
+    {
+      "norm": "EN 1366",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Brandwerende afdichtingen",
+          "url": "https://brandpreventietechniek.nl/wat-zijn-brandwerende-afdichtingen/"
+        }
+      ]
+    },
+    {
+      "norm": "EN 14604",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Basis brandmelders Fayron met lithiumbatterij",
+          "url": "https://brandpreventietechniek.nl/basis-brandmelders-fayron-met-lithiumbatterij/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 6069",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 6075",
+      "toelichting_van_de_site": "Welke brandwerendheid een afdichting moet halen, volgt uit de WBDBO tussen de brandcompartimenten (NEN 6068); voor rookwerendheid geldt NEN 6075.",
+      "bron": "https://brandpreventietechniek.nl/brandwerende-afdichtingen/",
+      "paginas": [
+        {
+          "titel": "Brandwerende afdichtingen laten aanbrengen en controleren",
+          "url": "https://brandpreventietechniek.nl/brandwerende-afdichtingen/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN 6088",
+      "toelichting_van_de_site": "Periodieke controle (o.a. conform NEN-EN 1838 en NEN 6088) borgt zichtbaarheid van vluchtroutes.",
+      "bron": "https://brandpreventietechniek.nl/faq/",
+      "paginas": [
+        {
+          "titel": "Veelgestelde vragen over onderhoud, keuring en brandveiligheid",
+          "url": "https://brandpreventietechniek.nl/faq/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN 1125",
+      "toelichting_van_de_site": "Onze evacuatieplannen sluiten aan op onder andere NEN 8112 (ontruimingsplannen), NEN 1414 (symbolen) en NEN-EN 1125 / NEN-EN 179 (paniek- en nooduitgangsbeslag).",
+      "bron": "https://brandpreventietechniek.nl/evacuatieplan/",
+      "paginas": [
+        {
+          "titel": "Evacuatieplan laten opstellen — een veilige, effectieve ontruiming conform NEN 8112",
+          "url": "https://brandpreventietechniek.nl/evacuatieplan/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN 1366",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Brandwerende doorvoeren laten aanleggen en onderhouden",
+          "url": "https://brandpreventietechniek.nl/brandwerende-doorvoeren/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN 14604",
+      "toelichting_van_de_site": "De rookmelder moet voldoen aan de NEN-EN 14604-norm .",
+      "bron": "https://brandpreventietechniek.nl/zijn-rookmelders-verplicht/",
+      "paginas": [
+        {
+          "titel": "Zijn rookmelders verplicht?",
+          "url": "https://brandpreventietechniek.nl/zijn-rookmelders-verplicht/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-EN 179",
+      "toelichting_van_de_site": "Onze evacuatieplannen sluiten aan op onder andere NEN 8112 (ontruimingsplannen), NEN 1414 (symbolen) en NEN-EN 1125 / NEN-EN 179 (paniek- en nooduitgangsbeslag).",
+      "bron": "https://brandpreventietechniek.nl/evacuatieplan/",
+      "paginas": [
+        {
+          "titel": "Evacuatieplan laten opstellen — een veilige, effectieve ontruiming conform NEN 8112",
+          "url": "https://brandpreventietechniek.nl/evacuatieplan/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-ISO 23601",
+      "toelichting_van_de_site": "Die laten per verdieping de vluchtroutes, nooduitgangen en blusmiddelen zien, met symbolen volgens NEN-ISO 23601.",
+      "bron": "https://brandpreventietechniek.nl/wat-moet-er-in-een-ontruimingsplan/",
+      "paginas": [
+        {
+          "titel": "Wat moet er in een ontruimingsplan?",
+          "url": "https://brandpreventietechniek.nl/wat-moet-er-in-een-ontruimingsplan/"
+        }
+      ]
+    },
+    {
+      "norm": "NEN-ISO 45001",
+      "toelichting_van_de_site": null,
+      "bron": null,
+      "paginas": [
+        {
+          "titel": "Veiligheidsplan laten opstellen — integraal veiligheidsbeleid voor uw organisatie",
+          "url": "https://brandpreventietechniek.nl/veiligheidsplan/"
+        }
+      ]
+    }
+  ]
+}
