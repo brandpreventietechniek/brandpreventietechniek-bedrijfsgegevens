@@ -1,6 +1,6 @@
 # Werkgebied Brandpreventie Techniek – België
 
-Bron: https://brandpreventietechniek.be · opgehaald 2026-11-30. Plaatsen met een eigen pagina per dienst op de website. Wij werken in heel België; ook buiten deze plaatsen.
+Bron: https://brandpreventietechniek.be · opgehaald 2026-12-01. Plaatsen met een eigen pagina per dienst op de website. Wij werken in heel België; ook buiten deze plaatsen.
 
 ## Provincies
 

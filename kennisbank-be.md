@@ -1,6 +1,6 @@
 # Kennisbank Brandpreventie Techniek – België
 
-Bron: https://brandpreventietechniek.be/kennisbank/ · opgehaald 2026-11-30. Per artikel de kern; de volledige uitleg staat op de website.
+Bron: https://brandpreventietechniek.be/kennisbank/ · opgehaald 2026-12-01. Per artikel de kern; de volledige uitleg staat op de website.
 
 ## Is een automatisch blussysteem verplicht?
 

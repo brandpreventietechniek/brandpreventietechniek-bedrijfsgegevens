@@ -1,6 +1,6 @@
 {
   "bron": "https://brandpreventietechniek.be/prijzenlijst/",
-  "opgehaald": "2026-11-30",
+  "opgehaald": "2026-12-01",
   "prijslijstversie": null,
   "valuta": "EUR",
   "btw": "exclusief btw",
@@ -237,25 +237,25 @@
     {
       "categorie": "Brandslanghaspel",
       "artikelcode": "81819125000",
-      "omschrijving": "Brandhaspel - Onderhoud en keuring 1 t/m 5 eenheden conform NBN 671-3",
+      "omschrijving": "Brandhaspel - Onderhoud en keuring 1 t/m 5 eenheden conform NBN EN 671-3",
       "prijs_eur_excl_btw": 39.0
     },
     {
       "categorie": "Brandslanghaspel",
       "artikelcode": "81819125001",
-      "omschrijving": "Brandhaspel - Onderhoud en keuring 6 t/m 10 eenheden conform NBN 671-3",
+      "omschrijving": "Brandhaspel - Onderhoud en keuring 6 t/m 10 eenheden conform NBN EN 671-3",
       "prijs_eur_excl_btw": 34.0
     },
     {
       "categorie": "Brandslanghaspel",
       "artikelcode": "81819125002",
-      "omschrijving": "Brandhaspel - Onderhoud en keuring 11 t/m 15 eenheden conform NBN 671-3",
+      "omschrijving": "Brandhaspel - Onderhoud en keuring 11 t/m 15 eenheden conform NBN EN 671-3",
       "prijs_eur_excl_btw": 29.0
     },
     {
       "categorie": "Brandslanghaspel",
       "artikelcode": "81819125003",
-      "omschrijving": "Brandhaspel - Onderhoud en keuring 16 eenheden of meer conform NBN 671-3",
+      "omschrijving": "Brandhaspel - Onderhoud en keuring 16 eenheden of meer conform NBN EN 671-3",
       "prijs_eur_excl_btw": 24.0
     },
     {
@@ -267,7 +267,7 @@
     {
       "categorie": "Brandslanghaspel",
       "artikelcode": "81819125011",
-      "omschrijving": "Inspectiekosten brandslanghaspel - afkeur - niet conform norm NBN 671-3",
+      "omschrijving": "Inspectiekosten brandslanghaspel - afkeur - niet conform norm NBN EN 671-3",
       "prijs_eur_excl_btw": 25.0
     },
     {

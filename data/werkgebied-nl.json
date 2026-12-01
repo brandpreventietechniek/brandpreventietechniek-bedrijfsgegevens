@@ -1,6 +1,6 @@
 {
   "bron": "https://brandpreventietechniek.nl",
-  "opgehaald": "2026-11-30",
+  "opgehaald": "2026-12-01",
   "opmerking": "Plaatsen met een eigen pagina per dienst op de website. Wij werken in heel Nederland en België; ook buiten deze plaatsen.",
   "plaatsen": [
     {
@@ -2468,10 +2468,6 @@
           "url": "https://brandpreventietechniek.nl/scope-10-keuring-emmen/"
         },
         {
-          "dienst": "Scope 12 keuring",
-          "url": "https://brandpreventietechniek.nl/scope-12-keuring-emmen/"
-        },
-        {
           "dienst": "Scope 8 keuring",
           "url": "https://brandpreventietechniek.nl/scope-8-keuring-emmen/"
         },
@@ -3804,6 +3800,10 @@
         {
           "dienst": "Scope 8 keuring",
           "url": "https://brandpreventietechniek.nl/scope-8-keuring-leeuwarden/"
+        },
+        {
+          "dienst": "Staalbekleding brandpreventie",
+          "url": "https://brandpreventietechniek.nl/staalbekleding-brandpreventie-leeuwarden/"
         }
       ]
     },
@@ -4906,10 +4906,6 @@
         {
           "dienst": "Brandwerende doorvoeringen",
           "url": "https://brandpreventietechniek.nl/brandwerende-doorvoeringen-oud-beijerland/"
-        },
-        {
-          "dienst": "NEN 1010 keuring",
-          "url": "https://brandpreventietechniek.nl/nen-1010-keuring-oud-beijerland/"
         }
       ]
     },

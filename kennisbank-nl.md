@@ -1,6 +1,6 @@
 # Kennisbank Brandpreventie Techniek – Nederland
 
-Bron: https://brandpreventietechniek.nl/kennisbank/ · opgehaald 2026-11-30. Per artikel de kern; de volledige uitleg staat op de website.
+Bron: https://brandpreventietechniek.nl/kennisbank/ · opgehaald 2026-12-01. Per artikel de kern; de volledige uitleg staat op de website.
 
 ## Advies en begeleiding in de bouw
 
@@ -14,13 +14,13 @@ Onderwerpen: Wat is advies en begeleiding bouw? · Wanneer is brandveiligheidsad
 
 Bron: https://brandpreventietechniek.nl/aed-onderhoud-en-keuring/
 
-Er is geen wettelijke keuringsnorm voor AED’s, wel een zorgplicht vanuit de Arbowet. Jaarlijks onderhoud aanbevolen; bij BPT € 115,00 per AED per jaar.
+Er is geen wettelijke keuringsnorm voor AED’s, wel een zorgplicht vanuit de Arbowet. Jaarlijks onderhoud aanbevolen; bij BPT vanaf € 35,00 per AED per jaar.
 
 Onderwerpen: Wat is een AED en waarom is onderhoud belangrijk? · Is AED onderhoud verplicht? · Hoe vaak moet een AED worden onderhouden? · Wat gebeurt er tijdens een AED keuring? · Wat kost AED onderhoud? · Wanneer moeten onderdelen worden vervangen? · Waar moet een AED geplaatst worden? · Veelgemaakte fouten bij AED’s · Waarom kiezen voor professioneel onderhoud?
 
 - **Is AED-onderhoud verplicht?** Er is in Nederland geen wettelijke keuringsnorm voor AED’s. Wel moet een aanwezige AED vanuit de Arbowet altijd goed werken, en fabrikanten adviseren jaarlijks professioneel onderhoud naast de maandelijkse zelftest.
 - **Hoe vaak moet een AED worden onderhouden?** Minimaal één keer per jaar professioneel, met tussentijds een maandelijkse visuele controle. Na gebruik worden de elektroden altijd vervangen en volgt een controle.
-- **Wat kost AED-onderhoud?** Bij Brandpreventie Techniek € 115,00 per AED per jaar (excl. btw), inclusief controlesticker en verzegeling. Vervanging van batterij of elektroden wordt apart berekend.
+- **Wat kost AED-onderhoud?** Bij Brandpreventie Techniek vanaf € 35,00 per AED per jaar (excl. btw), inclusief controlesticker en verzegeling. Vervanging van batterij of elektroden wordt apart berekend.
 
 ## Arbeidsmiddelen
 

@@ -1,6 +1,6 @@
 {
   "bron": "https://brandpreventietechniek.be",
-  "opgehaald": "2026-11-30",
+  "opgehaald": "2026-12-01",
   "opmerking": "Normen en regelgeving zoals genoemd op de website; de toelichting is een letterlijke zin van de site.",
   "normen": [
     {
@@ -91,6 +91,49 @@
       ]
     },
     {
+      "norm": "NBN EN 671-3",
+      "toelichting_van_de_site": "Jaarlijkse controle volgens NBN EN 671-3 en om de vijf jaar een druktest van de slang.",
+      "bron": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandslanghaspel/",
+      "paginas": [
+        {
+          "titel": "Onderhoud en keuring van brandslanghaspels",
+          "url": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandslanghaspel/"
+        },
+        {
+          "titel": "Prijslijst België — Brandveiligheid & Onderhoud",
+          "url": "https://brandpreventietechniek.be/prijzenlijst/"
+        },
+        {
+          "titel": "Veelgestelde vragen over brandbeveiliging",
+          "url": "https://brandpreventietechniek.be/faq/"
+        },
+        {
+          "titel": "Is een brandhaspel verplicht in België?",
+          "url": "https://brandpreventietechniek.be/is-een-brandhaspel-verplicht-in-belgie/"
+        },
+        {
+          "titel": "Normen- en Wetgevingsmatrix België",
+          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
+        },
+        {
+          "titel": "Welke keuringen zijn verplicht voor een bedrijf in België?",
+          "url": "https://brandpreventietechniek.be/welke-keuringen-zijn-verplicht-voor-een-bedrijf-in-belgie/"
+        },
+        {
+          "titel": "Werken bij Brandpreventie Techniek",
+          "url": "https://brandpreventietechniek.be/werkenbijbrandpreventietechniek/"
+        },
+        {
+          "titel": "Wat kost het keuren van een brandblusser in België?",
+          "url": "https://brandpreventietechniek.be/wat-kost-het-keuren-van-een-brandblusser-in-belgie/"
+        },
+        {
+          "titel": "Wettelijke verplichtingen brandpreventie in België",
+          "url": "https://brandpreventietechniek.be/wettelijke-verplichtingen/"
+        }
+      ]
+    },
+    {
       "norm": "NBN EN 3",
       "toelichting_van_de_site": "NBN EN 3 is de productnorm: die regelt hoe een brandblusser ontworpen en getest wordt, niet hoe hij periodiek gekeurd wordt.",
       "bron": "https://brandpreventietechniek.be/welke-en-norm-geldt-voor-de-keuring-van-draagbare-brandblussers/",
@@ -161,45 +204,6 @@
         {
           "titel": "Werken bij Brandpreventie Techniek",
           "url": "https://brandpreventietechniek.be/werkenbijbrandpreventietechniek/"
-        },
-        {
-          "titel": "Wettelijke verplichtingen brandpreventie in België",
-          "url": "https://brandpreventietechniek.be/wettelijke-verplichtingen/"
-        }
-      ]
-    },
-    {
-      "norm": "NBN EN 671-3",
-      "toelichting_van_de_site": "Jaarlijkse controle volgens NBN EN 671-3 en om de vijf jaar een druktest van de slang.",
-      "bron": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandslanghaspel/",
-      "paginas": [
-        {
-          "titel": "Onderhoud en keuring van brandslanghaspels",
-          "url": "https://brandpreventietechniek.be/onderhoud-en-keuring-brandslanghaspel/"
-        },
-        {
-          "titel": "Veelgestelde vragen over brandbeveiliging",
-          "url": "https://brandpreventietechniek.be/faq/"
-        },
-        {
-          "titel": "Is een brandhaspel verplicht in België?",
-          "url": "https://brandpreventietechniek.be/is-een-brandhaspel-verplicht-in-belgie/"
-        },
-        {
-          "titel": "Normen- en Wetgevingsmatrix België",
-          "url": "https://brandpreventietechniek.be/normen-en-wetgevingsmatrix-belgie/"
-        },
-        {
-          "titel": "Welke keuringen zijn verplicht voor een bedrijf in België?",
-          "url": "https://brandpreventietechniek.be/welke-keuringen-zijn-verplicht-voor-een-bedrijf-in-belgie/"
-        },
-        {
-          "titel": "Werken bij Brandpreventie Techniek",
-          "url": "https://brandpreventietechniek.be/werkenbijbrandpreventietechniek/"
-        },
-        {
-          "titel": "Wat kost het keuren van een brandblusser in België?",
-          "url": "https://brandpreventietechniek.be/wat-kost-het-keuren-van-een-brandblusser-in-belgie/"
         },
         {
           "titel": "Wettelijke verplichtingen brandpreventie in België",
@@ -415,17 +419,6 @@
       "norm": "EN 694",
       "toelichting_van_de_site": null,
       "bron": null,
-      "paginas": [
-        {
-          "titel": "Prijslijst België — Brandveiligheid & Onderhoud",
-          "url": "https://brandpreventietechniek.be/prijzenlijst/"
-        }
-      ]
-    },
-    {
-      "norm": "NBN 671-3",
-      "toelichting_van_de_site": "Onderhoud, beproeving, inspectiekosten en levering van brandslanghaspels conform NBN 671-3.",
-      "bron": "https://brandpreventietechniek.be/prijzenlijst/",
       "paginas": [
         {
           "titel": "Prijslijst België — Brandveiligheid & Onderhoud",
